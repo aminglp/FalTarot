@@ -1,0 +1,5 @@
+{
+  "name": "Tarot.LocalAI",
+  "rootNamespace": "Tarot.LocalAI",
+  "references": ["Tarot.Core"]
+}

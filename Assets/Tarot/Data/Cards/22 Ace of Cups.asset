@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc689d1915aad8149804674ec7cd6657, type: 3}
+  m_Name: 22 Ace of Cups
+  m_EditorClassIdentifier: Tarot.Game::Tarot.Game.CardDefinition
+  data:
+    id: 22
+    suit: 1
+    rank: 1
+    name:
+      en: Ace of Cups
+      fa: "\u0622\u0633 \u062C\u0627\u0645"
+    symbol:
+      en: An overflowing cup
+      fa: "\u062C\u0627\u0645 \u0644\u0628\u0631\u06CC\u0632"
+    upright:
+      theme:
+        en: A new feeling
+        fa: "\u0634\u0631\u0648\u0639 \u06CC\u06A9 \u0627\u062D\u0633\u0627\u0633
+          \u062A\u0627\u0632\u0647"
+      insight:
+        en: A new emotion or connection may be worth making room for.
+        fa: "\u0639\u0644\u0627\u0642\u0647\u200C\u0627\u06CC \u06A9\u0647 \u062A\u0627\u0632\u0647
+          \u0634\u06A9\u0644 \u06AF\u0631\u0641\u062A\u0647 \u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u062F
+          \u0641\u0631\u0635\u062A\u06CC \u0628\u0631\u0627\u06CC \u0646\u0632\u062F\u06CC\u06A9\u200C\u062A\u0631
+          \u0634\u062F\u0646 \u0628\u0627\u0634\u062F. \u0647\u0646\u0648\u0632 \u0628\u0631\u0627\u06CC
+          \u0646\u062A\u06CC\u062C\u0647 \u06AF\u0631\u0641\u062A\u0646 \u062F\u0631\u0628\u0627\u0631\u0647\u0654
+          \u0622\u06CC\u0646\u062F\u0647\u0654 \u0627\u06CC\u0646 \u0631\u0627\u0628\u0637\u0647
+          \u0632\u0648\u062F \u0627\u0633\u062A."
+      step:
+        en: Name the feeling without judging it.
+        fa: "\u0627\u062D\u0633\u0627\u0633\u062A \u0631\u0627 \u062F\u0631 \u06CC\u06A9
+          \u062C\u0645\u0644\u0647 \u0628\u06AF\u0648 \u0648 \u0628\u0647 \u0637\u0631\u0641
+          \u0645\u0642\u0627\u0628\u0644 \u0641\u0631\u0635\u062A \u0628\u062F\u0647
+          \u0646\u0638\u0631\u0634 \u0631\u0627 \u0628\u06AF\u0648\u06CC\u062F."
+      question:
+        en: Which new feeling deserves my attention?
+        fa: "\u06A9\u062F\u0627\u0645 \u0627\u062D\u0633\u0627\u0633 \u062A\u0627\u0632\u0647
+          \u0627\u0631\u0632\u0634 \u062A\u0648\u062C\u0647 \u0628\u06CC\u0634\u062A\u0631\u06CC
+          \u062F\u0627\u0631\u062F\u061F"
+      brief:
+        en: A new emotion or connection may be worth making room for.
+        fa: "\u06CC\u06A9 \u0627\u062D\u0633\u0627\u0633 \u062A\u0627\u0632\u0647
+          \u0627\u0631\u0632\u0634 \u0622\u0646 \u0631\u0627 \u062F\u0627\u0631\u062F
+          \u06A9\u0647 \u0628\u0647\u200C\u062A\u062F\u0631\u06CC\u062C \u0628\u0634\u0646\u0627\u0633\u06CC\u200C\u0627\u0634."
+      lean: +
+      lens: talk
+    reversed:
+      theme:
+        en: Bottled-up feelings
+        fa: "\u0628\u0647 \u0632\u0628\u0627\u0646 \u0646\u06CC\u0627\u0648\u0631\u062F\u0646
+          \u0627\u062D\u0633\u0627\u0633"
+      insight:
+        en: Keeping a feeling private for too long can make it harder to express.
+        fa: "\u0634\u0627\u06CC\u062F \u0628\u0631\u0627\u06CC \u062C\u0644\u0648\u06AF\u06CC\u0631\u06CC
+          \u0627\u0632 \u062F\u0644\u062E\u0648\u0631\u06CC \u062D\u0631\u0641\u06CC
+          \u0631\u0627 \u0646\u06AF\u0647 \u062F\u0627\u0634\u062A\u0647\u200C\u0627\u06CC.
+          \u0637\u0631\u0641 \u0645\u0642\u0627\u0628\u0644 \u0645\u0645\u06A9\u0646
+          \u0627\u0633\u062A \u0627\u0632 \u0633\u06A9\u0648\u062A\u062A \u0628\u0631\u062F\u0627\u0634\u062A
+          \u062F\u06CC\u06AF\u0631\u06CC \u062F\u0627\u0634\u062A\u0647 \u0628\u0627\u0634\u062F."
+      step:
+        en: Write what you would like to say before starting the conversation.
+        fa: "\u062C\u0645\u0644\u0647\u200C\u0627\u062A \u0631\u0627 \u0628\u0627
+          \xAB\u0648\u0642\u062A\u06CC \u0627\u06CC\u0646 \u0627\u062A\u0641\u0627\u0642
+          \u0627\u0641\u062A\u0627\u062F\u060C \u0627\u062D\u0633\u0627\u0633 \u06A9\u0631\u062F\u0645\u2026\xBB
+          \u0634\u0631\u0648\u0639 \u06A9\u0646 \u0648 \u0647\u0645\u0627\u0646 \u0627\u062A\u0641\u0627\u0642
+          \u0631\u0627 \u062A\u0648\u0636\u06CC\u062D \u0628\u062F\u0647."
+      question:
+        en: Which feeling is hard to put into words?
+        fa: "\u06AF\u0641\u062A\u0646 \u06A9\u062F\u0627\u0645 \u0627\u062D\u0633\u0627\u0633\u0645
+          \u0628\u0631\u0627\u06CC\u0645 \u0633\u062E\u062A \u0634\u062F\u0647 \u0627\u0633\u062A\u061F"
+      brief:
+        en: Keeping a feeling private for too long can make it harder to express.
+        fa: "\u0648\u0642\u062A\u06CC \u0627\u062D\u0633\u0627\u0633\u062A \u0631\u0627
+          \u0646\u0645\u06CC\u200C\u06AF\u0648\u06CC\u06CC\u060C \u0637\u0631\u0641
+          \u0645\u0642\u0627\u0628\u0644 \u0645\u062C\u0628\u0648\u0631 \u0645\u06CC\u200C\u0634\u0648\u062F
+          \u062D\u062F\u0633 \u0628\u0632\u0646\u062F."
+      lean: '?'
+      lens: talk
+  face: {fileID: 2800000, guid: b4fe2ec9ed7dc47448d5fa29424de34c, type: 3}

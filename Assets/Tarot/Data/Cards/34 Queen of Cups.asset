@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc689d1915aad8149804674ec7cd6657, type: 3}
+  m_Name: 34 Queen of Cups
+  m_EditorClassIdentifier: Tarot.Game::Tarot.Game.CardDefinition
+  data:
+    id: 34
+    suit: 1
+    rank: 13
+    name:
+      en: Queen of Cups
+      fa: "\u0645\u0644\u06A9\u0647 \u062C\u0627\u0645"
+    symbol:
+      en: A closed cup beside water
+      fa: "\u062C\u0627\u0645 \u062F\u0631\u067E\u0648\u0634\u200C\u062F\u0627\u0631
+        \u06A9\u0646\u0627\u0631 \u0622\u0628"
+    upright:
+      theme:
+        en: Empathy
+        fa: "\u0634\u0646\u06CC\u062F\u0646 \u0627\u062D\u0633\u0627\u0633 \u0637\u0631\u0641
+          \u0645\u0642\u0627\u0628\u0644"
+      insight:
+        en: Careful listening may help more than an immediate solution.
+        fa: "\u06A9\u0633\u06CC \u06A9\u0647 \u0646\u0627\u0631\u0627\u062D\u062A
+          \u0627\u0633\u062A \u06AF\u0627\u0647\u06CC \u0642\u0628\u0644 \u0627\u0632
+          \u0634\u0646\u06CC\u062F\u0646 \u0631\u0627\u0647\u200C\u062D\u0644\u060C
+          \u0627\u062D\u062A\u06CC\u0627\u062C \u062F\u0627\u0631\u062F \u0645\u0637\u0645\u0626\u0646
+          \u0634\u0648\u062F \u062D\u0631\u0641\u0634 \u0631\u0627 \u062F\u0631\u0633\u062A
+          \u0641\u0647\u0645\u06CC\u062F\u0647\u200C\u0627\u06CC."
+      step:
+        en: Ask whether the other person wants advice or a listening ear.
+        fa: "\u0622\u0646\u0686\u0647 \u0627\u0632 \u062D\u0631\u0641\u0634 \u0641\u0647\u0645\u06CC\u062F\u06CC
+          \u062F\u0631 \u06CC\u06A9 \u062C\u0645\u0644\u0647 \u062A\u06A9\u0631\u0627\u0631
+          \u06A9\u0646 \u0648 \u0628\u067E\u0631\u0633 \u062F\u0631\u0633\u062A \u0645\u062A\u0648\u062C\u0647
+          \u0634\u062F\u0647\u200C\u0627\u06CC \u06CC\u0627 \u0646\u0647."
+      question:
+        en: Which feeling might I be missing when I listen?
+        fa: "\u0648\u0642\u062A\u06CC \u0627\u0648 \u062D\u0631\u0641 \u0645\u06CC\u200C\u0632\u0646\u062F\u060C
+          \u06A9\u062F\u0627\u0645 \u0627\u062D\u0633\u0627\u0633\u0634 \u0631\u0627
+          \u06A9\u0645\u062A\u0631 \u0645\u06CC\u200C\u0634\u0646\u0648\u0645\u061F"
+      brief:
+        en: Careful listening may help more than an immediate solution.
+        fa: "\u0627\u0648\u0644 \u0628\u06AF\u0630\u0627\u0631 \u0637\u0631\u0641
+          \u0645\u0642\u0627\u0628\u0644 \u062D\u0631\u0641\u0634 \u0631\u0627 \u062A\u0645\u0627\u0645
+          \u06A9\u0646\u062F \u062A\u0627 \u0628\u0641\u0647\u0645\u06CC \u0686\u0647
+          \u06A9\u0645\u06A9\u06CC \u0645\u06CC\u200C\u062E\u0648\u0627\u0647\u062F."
+      lean: +
+      lens: help
+    reversed:
+      theme:
+        en: Emotional overload
+        fa: "\u0628\u0647 \u062F\u0648\u0634 \u06A9\u0634\u06CC\u062F\u0646 \u0646\u0627\u0631\u0627\u062D\u062A\u06CC
+          \u062F\u06CC\u06AF\u0631\u0627\u0646"
+      insight:
+        en: It can be hard to separate your feelings from those of others.
+        fa: "\u0648\u0642\u062A\u06CC \u062E\u0648\u062F\u062A \u0631\u0627 \u0645\u0633\u0626\u0648\u0644
+          \u062D\u0627\u0644 \u0647\u0645\u0647 \u0645\u06CC\u200C\u062F\u0627\u0646\u06CC\u060C
+          \u0645\u0645\u06A9\u0646 \u0627\u0633\u062A \u0628\u0631\u0627\u06CC \u0646\u06CC\u0627\u0632\u0647\u0627\u06CC
+          \u062E\u0648\u062F\u062A \u0627\u0646\u0631\u0698\u06CC \u0646\u062F\u0627\u0634\u062A\u0647
+          \u0628\u0627\u0634\u06CC."
+      step:
+        en: Take a quiet moment to name what you feel yourself.
+        fa: "\u0645\u0634\u062E\u0635 \u06A9\u0646 \u0686\u0647 \u06A9\u0645\u06A9\u06CC
+          \u0627\u0632 \u062F\u0633\u062A\u062A \u0628\u0631\u0645\u06CC\u200C\u0622\u06CC\u062F
+          \u0648 \u06A9\u062F\u0627\u0645 \u062A\u0635\u0645\u06CC\u0645 \u0631\u0627
+          \u0628\u0627\u06CC\u062F \u0628\u0647 \u062E\u0648\u062F \u0641\u0631\u062F
+          \u0628\u0633\u067E\u0627\u0631\u06CC."
+      question:
+        en: Which problem belongs to someone else to solve?
+        fa: "\u062D\u0644 \u06A9\u062F\u0627\u0645 \u0645\u0634\u06A9\u0644 \u0628\u0631
+          \u0639\u0647\u062F\u0647\u0654 \u0645\u0646 \u0646\u06CC\u0633\u062A\u061F"
+      brief:
+        en: It can be hard to separate your feelings from those of others.
+        fa: "\u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u06CC \u0628\u0647 \u0646\u0627\u0631\u0627\u062D\u062A\u06CC
+          \u06A9\u0633\u06CC \u0627\u0647\u0645\u06CC\u062A \u0628\u062F\u0647\u06CC\u060C
+          \u0628\u06CC\u200C\u0622\u0646\u06A9\u0647 \u062D\u0644 \u0647\u0645\u0647\u0654
+          \u0645\u0634\u06A9\u0644\u0627\u062A\u0634 \u0631\u0627 \u0628\u0647 \u0639\u0647\u062F\u0647
+          \u0628\u06AF\u06CC\u0631\u06CC."
+      lean: '?'
+      lens: boundary
+  face: {fileID: 2800000, guid: 6f7d81d9954970b49b56659fc54bfaa6, type: 3}

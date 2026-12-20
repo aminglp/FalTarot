@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2092a70842f0e134d9011cdce6fe10ca, type: 3}
+  m_Name: four
+  m_EditorClassIdentifier: Tarot.Game::Tarot.Game.SpreadDefinition
+  data:
+    id: four
+    inputHint: placeholder
+    name:
+      en: Four Directions
+      fa: "\u0641\u0627\u0644 \u0686\u0647\u0627\u0631\u06A9\u0627\u0631\u062A\u06CC"
+    description:
+      en: From the issue to a possible outcome
+      fa: "\u0645\u0633\u0626\u0644\u0647\u060C \u0686\u0627\u0644\u0634\u060C \u0631\u0627\u0647\u200C\u062D\u0644
+        \u0648 \u0646\u062A\u06CC\u062C\u0647\u0654 \u0627\u062D\u062A\u0645\u0627\u0644\u06CC"
+    summary:
+      en: "{insight2}\n\nFacing the challenge   \xB7   {ask1}"
+      fa: "{insight2}\n\n\u0628\u0631\u0627\u06CC \u0631\u0648\u0628\u0647\u200C\u0631\u0648
+        \u0634\u062F\u0646 \u0628\u0627 \u0686\u0627\u0644\u0634   \xB7   {ask1}"
+    action:
+      en: '{step2}'
+      fa: '{step2}'
+    shortForm:
+      en: '{brief2}'
+      fa: '{brief2}'
+    positions:
+    - label:
+        en: Main issue
+        fa: "\u0627\u0635\u0644 \u0645\u0627\u062C\u0631\u0627"
+      hint:
+        en: Compare this idea with the main reason you asked.
+        fa: "\u0627\u06AF\u0631 \u0628\u062E\u0648\u0627\u0647\u06CC \u0645\u0633\u0626\u0644\u0647
+          \u0631\u0627 \u062F\u0631 \u06CC\u06A9 \u062C\u0645\u0644\u0647 \u0628\u06AF\u0648\u06CC\u06CC\u060C
+          \u0686\u0647 \u0645\u06CC\u200C\u06AF\u0648\u06CC\u06CC\u061F"
+      x: -1.86
+      y: 0
+      turn: 0
+    - label:
+        en: Challenge
+        fa: "\u0686\u0627\u0644\u0634 \u0627\u0635\u0644\u06CC"
+      hint:
+        en: Identify the part of the issue that is hardest to address.
+        fa: "\u0647\u0646\u06AF\u0627\u0645 \u0631\u0633\u06CC\u062F\u0646 \u0628\u0647
+          \u06A9\u062F\u0627\u0645 \u0645\u0631\u062D\u0644\u0647 \u0645\u0639\u0645\u0648\u0644\u0627\u064B
+          \u06A9\u0627\u0631 \u0633\u062E\u062A \u0645\u06CC\u200C\u0634\u0648\u062F\u061F"
+      x: -0.62
+      y: 0
+      turn: 0
+    - label:
+        en: Advice
+        fa: "\u0631\u0627\u0647\u200C\u062D\u0644 \u067E\u06CC\u0634\u0646\u0647\u0627\u062F\u06CC"
+      hint:
+        en: Try the suggestion on a small scale before committing.
+        fa: "\u0628\u0627 \u0627\u0645\u06A9\u0627\u0646\u0627\u062A \u0641\u0639\u0644\u06CC\u060C
+          \u0686\u0647 \u0628\u062E\u0634\u06CC \u0627\u0632 \u0627\u06CC\u0646 \u067E\u06CC\u0634\u0646\u0647\u0627\u062F
+          \u0631\u0627 \u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u06CC \u0627\u062C\u0631\u0627
+          \u06A9\u0646\u06CC\u061F"
+      x: 0.62
+      y: 0
+      turn: 0
+    - label:
+        en: Outcome
+        fa: "\u0646\u062A\u06CC\u062C\u0647\u0654 \u0627\u062D\u062A\u0645\u0627\u0644\u06CC"
+      hint:
+        en: This outcome depends on what you do next.
+        fa: "\u0627\u06AF\u0631 \u0627\u06CC\u0646 \u0645\u0633\u06CC\u0631 \u0631\u0627
+          \u0627\u062F\u0627\u0645\u0647 \u0628\u062F\u0647\u06CC\u060C \u0627\u0632
+          \u06A9\u062C\u0627 \u0645\u06CC\u200C\u0641\u0647\u0645\u06CC \u0646\u062A\u06CC\u062C\u0647
+          \u0628\u0631\u0627\u06CC\u062A \u0631\u0636\u0627\u06CC\u062A\u200C\u0628\u062E\u0634
+          \u0627\u0633\u062A\u061F"
+      x: 1.86
+      y: 0
+      turn: 0
+    binary: 0
+    focus: 2

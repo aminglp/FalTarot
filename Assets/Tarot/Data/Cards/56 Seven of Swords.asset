@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc689d1915aad8149804674ec7cd6657, type: 3}
+  m_Name: 56 Seven of Swords
+  m_EditorClassIdentifier: Tarot.Game::Tarot.Game.CardDefinition
+  data:
+    id: 56
+    suit: 3
+    rank: 7
+    name:
+      en: Seven of Swords
+      fa: "\u0647\u0641\u062A \u0634\u0645\u0634\u06CC\u0631"
+    symbol:
+      en: Two swords left behind
+      fa: "\u0645\u0631\u062F\u06CC \u0628\u0627 \u067E\u0646\u062C \u062A\u06CC\u063A\u0647
+        \u0648 \u062F\u0648 \u062A\u06CC\u063A\u0647\u0654 \u062C\u0627 \u0645\u0627\u0646\u062F\u0647"
+    upright:
+      theme:
+        en: Withholding information
+        fa: "\u067E\u0646\u0647\u0627\u0646 \u0645\u0627\u0646\u062F\u0646 \u0628\u062E\u0634\u06CC
+          \u0627\u0632 \u0645\u0627\u062C\u0631\u0627"
+      insight:
+        en: "Keeping a detail private may affect someone else\u2019s choice."
+        fa: "\u0645\u0645\u06A9\u0646 \u0627\u0633\u062A \u0628\u0631\u0627\u06CC
+          \u067E\u0631\u0647\u06CC\u0632 \u0627\u0632 \u062F\u0631\u062F\u0633\u0631\u060C
+          \u0628\u062E\u0634\u06CC \u0627\u0632 \u0645\u0648\u0636\u0648\u0639 \u062F\u0631
+          \u06AF\u0641\u062A\u200C\u0648\u06AF\u0648 \u062C\u0627 \u0627\u0641\u062A\u0627\u062F\u0647
+          \u0628\u0627\u0634\u062F. \u0647\u0646\u0648\u0632 \u0645\u0639\u0644\u0648\u0645
+          \u0646\u06CC\u0633\u062A \u062F\u0644\u06CC\u0644\u0634 \u0686\u06CC\u0633\u062A."
+      step:
+        en: Check who needs to know what before a decision.
+        fa: "\u067E\u06CC\u0634 \u0627\u0632 \u0642\u0636\u0627\u0648\u062A \u0628\u067E\u0631\u0633
+          \u0686\u0647 \u062A\u0635\u0645\u06CC\u0645\u06CC \u06AF\u0631\u0641\u062A\u0647
+          \u0634\u062F\u0647 \u0648 \u0686\u0647 \u0686\u06CC\u0632\u0647\u0627\u06CC\u06CC
+          \u0647\u0646\u0648\u0632 \u0642\u0637\u0639\u06CC \u0646\u06CC\u0633\u062A."
+      question:
+        en: What part of the story is still missing?
+        fa: "\u06A9\u062F\u0627\u0645 \u0628\u062E\u0634 \u0645\u0627\u062C\u0631\u0627
+          \u0647\u0646\u0648\u0632 \u06AF\u0641\u062A\u0647 \u0646\u0634\u062F\u0647
+          \u0627\u0633\u062A\u061F"
+      brief:
+        en: "Keeping a detail private may affect someone else\u2019s choice."
+        fa: "\u0628\u062E\u0634\u06CC \u0627\u0632 \u0645\u0627\u062C\u0631\u0627
+          \u0647\u0646\u0648\u0632 \u06AF\u0641\u062A\u0647 \u0646\u0634\u062F\u0647
+          \u0627\u0633\u062A. \u067E\u06CC\u0634 \u0627\u0632 \u0642\u0636\u0627\u0648\u062A
+          \u0622\u0646 \u0631\u0627 \u0631\u0648\u0634\u0646 \u06A9\u0646."
+      lean: '-'
+      lens: verify
+    reversed:
+      theme:
+        en: A discrepancy exposed
+        fa: "\u0631\u0648\u0634\u0646 \u0634\u062F\u0646 \u06CC\u06A9 \u062A\u0646\u0627\u0642\u0636"
+      insight:
+        en: An inconsistency may be ready to come to light.
+        fa: "\u0634\u0627\u06CC\u062F \u0686\u06CC\u0632\u06CC \u06A9\u0647 \u062D\u0627\u0644\u0627
+          \u0645\u06CC\u200C\u0634\u0646\u0648\u06CC \u0628\u0627 \u062D\u0631\u0641
+          \u0642\u0628\u0644\u06CC \u062C\u0648\u0631 \u062F\u0631\u0646\u06CC\u0627\u06CC\u062F.
+          \u0631\u0648\u0634\u0646 \u06A9\u0631\u062F\u0646 \u0627\u06CC\u0646 \u062A\u0641\u0627\u0648\u062A
+          \u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u062F \u062C\u0644\u0648\u06CC
+          \u06CC\u06A9 \u0633\u0648\u0621\u062A\u0641\u0627\u0647\u0645 \u0631\u0627
+          \u0628\u06AF\u06CC\u0631\u062F."
+      step:
+        en: Clarify the difference between two versions of the story.
+        fa: "\u062F\u0648 \u062D\u0631\u0641 \u0645\u062A\u0641\u0627\u0648\u062A
+          \u0631\u0627 \u062F\u0642\u06CC\u0642 \u0646\u0642\u0644 \u06A9\u0646 \u0648
+          \u0628\u067E\u0631\u0633 \u062F\u0631 \u0627\u06CC\u0646 \u0641\u0627\u0635\u0644\u0647
+          \u0686\u0647 \u062A\u063A\u06CC\u06CC\u0631\u06CC \u06A9\u0631\u062F\u0647
+          \u0627\u0633\u062A."
+      question:
+        en: What might explain the difference between these accounts?
+        fa: "\u0686\u0647 \u0686\u06CC\u0632\u06CC \u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u062F
+          \u062A\u0641\u0627\u0648\u062A \u0627\u06CC\u0646 \u062F\u0648 \u0631\u0648\u0627\u06CC\u062A
+          \u0631\u0627 \u062A\u0648\u0636\u06CC\u062D \u0628\u062F\u0647\u062F\u061F"
+      brief:
+        en: An inconsistency may be ready to come to light.
+        fa: "\u062F\u0648 \u062D\u0631\u0641 \u0645\u062A\u0641\u0627\u0648\u062A
+          \u0634\u0646\u06CC\u062F\u0647\u200C\u0627\u06CC. \u0627\u0648\u0644 \u0628\u0641\u0647\u0645
+          \u062F\u0631 \u0627\u06CC\u0646 \u0641\u0627\u0635\u0644\u0647 \u0686\u0647
+          \u0627\u062A\u0641\u0627\u0642\u06CC \u0627\u0641\u062A\u0627\u062F\u0647
+          \u0627\u0633\u062A."
+      lean: '?'
+      lens: talk
+  face: {fileID: 2800000, guid: 514fe852ac9406343b3c11ce919713a4, type: 3}

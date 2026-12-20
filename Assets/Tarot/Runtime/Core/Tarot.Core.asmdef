@@ -1,0 +1,6 @@
+{
+  "name": "Tarot.Core",
+  "rootNamespace": "Tarot.Core",
+  "references": [],
+  "noEngineReferences": true
+}

@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc689d1915aad8149804674ec7cd6657, type: 3}
+  m_Name: 06 The Lovers
+  m_EditorClassIdentifier: Tarot.Game::Tarot.Game.CardDefinition
+  data:
+    id: 6
+    suit: 0
+    rank: 6
+    name:
+      en: The Lovers
+      fa: "\u0639\u0627\u0634\u0642\u0627\u0646"
+    symbol:
+      en: Two people under an angel
+      fa: "\u062F\u0648 \u067E\u06CC\u06A9\u0631 \u0632\u06CC\u0631 \u0628\u0627\u0644
+        \u0641\u0631\u0634\u062A\u0647"
+    upright:
+      theme:
+        en: Shared values
+        fa: "\u0647\u0645\u0627\u0647\u0646\u06AF \u0628\u0648\u062F\u0646 \u062E\u0648\u0627\u0633\u062A\u0647\u200C\u0647\u0627"
+      insight:
+        en: A choice is easier when both people say what matters to them.
+        fa: "\u06AF\u0627\u0647\u06CC \u062F\u0648 \u0646\u0641\u0631 \u06CC\u06A9
+          \u0686\u06CC\u0632 \u0631\u0627 \u0645\u06CC\u200C\u062E\u0648\u0627\u0647\u0646\u062F
+          \u0627\u0645\u0627 \u062F\u0631\u0628\u0627\u0631\u0647\u0654 \u0631\u0627\u0647
+          \u0631\u0633\u06CC\u062F\u0646 \u0628\u0647 \u0622\u0646 \u062A\u0648\u0627\u0641\u0642
+          \u0646\u062F\u0627\u0631\u0646\u062F. \u0628\u0631\u0627\u06CC \u0627\u0646\u062A\u062E\u0627\u0628
+          \u0645\u0634\u062A\u0631\u06A9\u060C \u0647\u0631 \u062F\u0648 \u0628\u0627\u06CC\u062F
+          \u0628\u062A\u0648\u0627\u0646\u06CC\u062F \u0628\u06AF\u0648\u06CC\u06CC\u062F
+          \u0686\u0647 \u0686\u06CC\u0632\u06CC \u0628\u0631\u0627\u06CC\u062A\u0627\u0646
+          \u0645\u0647\u0645\u200C\u062A\u0631 \u0627\u0633\u062A."
+      step:
+        en: Name one priority you share and one you need to discuss.
+        fa: "\u0647\u0631 \u06A9\u062F\u0627\u0645 \u062C\u062F\u0627\u06AF\u0627\u0646\u0647
+          \u062F\u0648 \u0627\u0648\u0644\u0648\u06CC\u062A \u062E\u0648\u062F \u0631\u0627
+          \u0628\u0646\u0648\u06CC\u0633\u06CC\u062F \u0648 \u0628\u0639\u062F \u0641\u0647\u0631\u0633\u062A\u200C\u0647\u0627
+          \u0631\u0627 \u0645\u0642\u0627\u06CC\u0633\u0647 \u06A9\u0646\u06CC\u062F."
+      question:
+        en: How do I know we want the same thing?
+        fa: "\u0686\u0637\u0648\u0631 \u0645\u06CC\u200C\u0641\u0647\u0645\u0645
+          \u0647\u0631 \u062F\u0648 \u06CC\u06A9 \u0686\u06CC\u0632 \u0645\u06CC\u200C\u062E\u0648\u0627\u0647\u06CC\u0645\u061F"
+      brief:
+        en: A choice is easier when both people say what matters to them.
+        fa: "\u0642\u0628\u0644 \u0627\u0632 \u062A\u0639\u0647\u062F\u060C \u0645\u0637\u0645\u0626\u0646
+          \u0634\u0648 \u0647\u0631 \u062F\u0648 \u0627\u0632 \u0622\u06CC\u0646\u062F\u0647
+          \u06CC\u06A9 \u0686\u06CC\u0632 \u0645\u06CC\u200C\u062E\u0648\u0627\u0647\u06CC\u062F."
+      lean: +
+      lens: talk
+    reversed:
+      theme:
+        en: Different priorities
+        fa: "\u0627\u062E\u062A\u0644\u0627\u0641 \u062F\u0631 \u0627\u0648\u0644\u0648\u06CC\u062A\u200C\u0647\u0627"
+      insight:
+        en: An apparent agreement can hide different expectations.
+        fa: "\u0645\u0645\u06A9\u0646 \u0627\u0633\u062A \u067E\u0634\u062A \u06CC\u06A9
+          \u0627\u062E\u062A\u0644\u0627\u0641 \u062A\u06A9\u0631\u0627\u0631\u06CC\u060C
+          \u062F\u0648 \u0627\u0646\u062A\u0638\u0627\u0631 \u0645\u062A\u0641\u0627\u0648\u062A
+          \u0628\u0627\u0634\u062F. \u062A\u0627 \u0648\u0642\u062A\u06CC \u0647\u0631
+          \u062F\u0648 \u0627\u0646\u062A\u0638\u0627\u0631 \u0631\u0648\u0634\u0646
+          \u0646\u0634\u0648\u0646\u062F\u060C \u062A\u0648\u0627\u0641\u0642 \u0638\u0627\u0647\u0631\u06CC
+          \u0645\u0634\u06A9\u0644 \u0631\u0627 \u062D\u0644 \u0646\u0645\u06CC\u200C\u06A9\u0646\u062F."
+      step:
+        en: Ask each person to describe what they think was agreed.
+        fa: "\u0628\u067E\u0631\u0633 \xAB\u062F\u0631 \u0627\u06CC\u0646 \u062A\u0635\u0645\u06CC\u0645
+          \u0627\u0632 \u0686\u0647 \u0686\u06CC\u0632\u06CC \u062D\u0627\u0636\u0631
+          \u0646\u06CC\u0633\u062A\u06CC \u0628\u06AF\u0630\u0631\u06CC\u061F\xBB
+          \u0648 \u062C\u0648\u0627\u0628 \u062E\u0648\u062F\u062A \u0631\u0627 \u0647\u0645
+          \u0628\u06AF\u0648."
+      question:
+        en: Which priority have we yet to agree on?
+        fa: "\u062F\u0631\u0628\u0627\u0631\u0647\u0654 \u06A9\u062F\u0627\u0645
+          \u0627\u0648\u0644\u0648\u06CC\u062A \u0647\u0646\u0648\u0632 \u062A\u0648\u0627\u0641\u0642
+          \u0646\u062F\u0627\u0631\u06CC\u0645\u061F"
+      brief:
+        en: An apparent agreement can hide different expectations.
+        fa: "\u0627\u062E\u062A\u0644\u0627\u0641 \u0627\u0635\u0644\u06CC \u0628\u0631
+          \u0633\u0631 \u0686\u06CC\u0632\u06CC \u0627\u0633\u062A \u06A9\u0647 \u0647\u0631
+          \u06A9\u062F\u0627\u0645 \u0645\u0647\u0645\u200C\u062A\u0631 \u0645\u06CC\u200C\u062F\u0627\u0646\u06CC\u062F."
+      lean: '-'
+      lens: talk
+  face: {fileID: 2800000, guid: 8319c788db4190546beb9aee0e707d5e, type: 3}

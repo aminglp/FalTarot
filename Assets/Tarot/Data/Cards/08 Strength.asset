@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc689d1915aad8149804674ec7cd6657, type: 3}
+  m_Name: 08 Strength
+  m_EditorClassIdentifier: Tarot.Game::Tarot.Game.CardDefinition
+  data:
+    id: 8
+    suit: 0
+    rank: 8
+    name:
+      en: Strength
+      fa: "\u0642\u062F\u0631\u062A"
+    symbol:
+      en: A woman with a lion
+      fa: "\u0632\u0646 \u0648 \u0634\u06CC\u0631"
+    upright:
+      theme:
+        en: Calm courage
+        fa: "\u0642\u0627\u0637\u0639\u06CC\u062A \u0628\u062F\u0648\u0646 \u062F\u0639\u0648\u0627"
+      insight:
+        en: Patience can help you hold your ground without increasing tension.
+        fa: "\u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u06CC \u0628\u0627 \u06CC\u06A9
+          \u062F\u0631\u062E\u0648\u0627\u0633\u062A \u0645\u062E\u0627\u0644\u0641\u062A
+          \u06A9\u0646\u06CC \u0648 \u062F\u0631 \u0639\u06CC\u0646 \u062D\u0627\u0644
+          \u0627\u062D\u062A\u0631\u0627\u0645 \u0637\u0631\u0641 \u0645\u0642\u0627\u0628\u0644
+          \u0631\u0627 \u0646\u06AF\u0647 \u062F\u0627\u0631\u06CC. \u0644\u0627\u0632\u0645
+          \u0646\u06CC\u0633\u062A \u0628\u0631\u0627\u06CC \u062C\u062F\u06CC \u06AF\u0631\u0641\u062A\u0647
+          \u0634\u062F\u0646 \u0635\u062F\u0627\u06CC\u062A \u0631\u0627 \u0628\u0627\u0644\u0627
+          \u0628\u0628\u0631\u06CC."
+      step:
+        en: State one boundary in a calm, direct sentence.
+        fa: "\u067E\u0627\u0633\u062E\u062A \u0631\u0627 \u062F\u0631 \u062F\u0648
+          \u062C\u0645\u0644\u0647 \u062A\u0645\u0631\u06CC\u0646 \u06A9\u0646. \u0627\u0648\u0644
+          \u0628\u06AF\u0648 \u0686\u0647 \u06A9\u0627\u0631\u06CC \u0627\u0632 \u062A\u0648
+          \u0628\u0631\u0646\u0645\u06CC\u200C\u0622\u06CC\u062F \u0648 \u0628\u0639\u062F
+          \u0628\u06AF\u0648 \u0686\u0647 \u06A9\u0645\u06A9\u06CC \u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u06CC
+          \u0628\u06A9\u0646\u06CC."
+      question:
+        en: How could I stand my ground calmly?
+        fa: "\u0686\u0637\u0648\u0631 \u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u0645
+          \u0628\u062F\u0648\u0646 \u062F\u0639\u0648\u0627 \u0631\u0648\u06CC \u062E\u0648\u0627\u0633\u062A\u0647\u200C\u0627\u0645
+          \u0628\u0627\u06CC\u0633\u062A\u0645\u061F"
+      brief:
+        en: Patience can help you hold your ground without increasing tension.
+        fa: "\u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u06CC \u0622\u0631\u0627\u0645
+          \u062D\u0631\u0641 \u0628\u0632\u0646\u06CC \u0648 \u0647\u0645\u0686\u0646\u0627\u0646
+          \u0631\u0648\u06CC \u062A\u0635\u0645\u06CC\u0645\u062A \u0628\u0627\u06CC\u0633\u062A\u06CC."
+      lean: +
+      lens: boundary
+    reversed:
+      theme:
+        en: Self-doubt
+        fa: "\u062F\u0633\u062A\u200C\u06A9\u0645 \u06AF\u0631\u0641\u062A\u0646
+          \u062A\u0648\u0627\u0646 \u062E\u0648\u062F"
+      insight:
+        en: You may be underestimating your ability to handle a difficult moment.
+        fa: "\u06CC\u06A9 \u062A\u062C\u0631\u0628\u0647\u0654 \u0646\u0627\u0645\u0648\u0641\u0642
+          \u0645\u0645\u06A9\u0646 \u0627\u0633\u062A \u0628\u0627\u0639\u062B \u0634\u062F\u0647
+          \u0628\u0627\u0634\u062F \u062A\u0648\u0627\u0646\u0627\u06CC\u06CC\u200C\u0647\u0627\u06CC\u06CC
+          \u0631\u0627 \u06A9\u0647 \u0628\u0627\u0631\u0647\u0627 \u0628\u0647 \u06A9\u0627\u0631
+          \u0628\u0631\u062F\u0647\u200C\u0627\u06CC \u0641\u0631\u0627\u0645\u0648\u0634
+          \u06A9\u0646\u06CC."
+      step:
+        en: Recall one similar situation you managed well.
+        fa: "\u06CC\u06A9 \u0645\u0648\u0642\u0639\u06CC\u062A \u0645\u0634\u0627\u0628\u0647
+          \u0631\u0627 \u06A9\u0647 \u0627\u0632 \u067E\u0633 \u0622\u0646 \u0628\u0631\u0622\u0645\u062F\u06CC
+          \u0628\u0647 \u06CC\u0627\u062F \u0628\u06CC\u0627\u0648\u0631 \u0648 \u0645\u0634\u062E\u0635
+          \u06A9\u0646 \u06A9\u062F\u0627\u0645 \u0645\u0647\u0627\u0631\u062A\u062A
+          \u0622\u0646\u062C\u0627 \u0628\u0647 \u06A9\u0627\u0631\u062A \u0622\u0645\u062F."
+      question:
+        en: When have I handled a similar challenge?
+        fa: "\u0642\u0628\u0644\u0627\u064B \u0627\u0632 \u067E\u0633 \u0686\u0647
+          \u0645\u0634\u06A9\u0644 \u0645\u0634\u0627\u0628\u0647\u06CC \u0628\u0631\u0622\u0645\u062F\u0647\u200C\u0627\u0645\u061F"
+      brief:
+        en: You may be underestimating your ability to handle a difficult moment.
+        fa: "\u062A\u0648\u0627\u0646\u062A \u0631\u0627 \u06A9\u0645\u062A\u0631
+          \u0627\u0632 \u0686\u06CC\u0632\u06CC \u06A9\u0647 \u0642\u0628\u0644\u0627\u064B
+          \u0646\u0634\u0627\u0646 \u062F\u0627\u062F\u0647\u200C\u0627\u06CC \u062D\u0633\u0627\u0628
+          \u0645\u06CC\u200C\u06A9\u0646\u06CC."
+      lean: '?'
+      lens: help
+  face: {fileID: 2800000, guid: 4dbc12ee4aa92f541ba97bc5f8bd4e69, type: 3}

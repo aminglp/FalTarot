@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2092a70842f0e134d9011cdce6fe10ca, type: 3}
+  m_Name: choice
+  m_EditorClassIdentifier: Tarot.Game::Tarot.Game.SpreadDefinition
+  data:
+    id: choice
+    inputHint: twoHint
+    name:
+      en: Two Paths
+      fa: "\u062F\u0648\u0631\u0627\u0647\u06CC"
+    description:
+      en: Two options and a way to compare them
+      fa: "\u062F\u0648 \u0631\u0627\u0647 \u0631\u0627 \u0628\u0627 \u06CC\u06A9
+        \u0645\u0639\u06CC\u0627\u0631 \u0645\u0642\u0627\u06CC\u0633\u0647 \u06A9\u0646"
+    summary:
+      en: "{insight2}\n\nFirst option   \xB7   {ask0}\n\nSecond option   \xB7   {ask1}"
+      fa: "{insight2}\n\n\u0631\u0627\u0647 \u0627\u0648\u0644   \xB7   {ask0}\n\n\u0631\u0627\u0647
+        \u062F\u0648\u0645   \xB7   {ask1}"
+    action:
+      en: Compare the two options with this in mind. {brief2}
+      fa: "\u0628\u0631\u0627\u06CC \u0645\u0642\u0627\u06CC\u0633\u0647\u0654 \u062F\u0648
+        \u0631\u0627\u0647\u060C \u0627\u06CC\u0646 \u0646\u06A9\u062A\u0647 \u0631\u0627
+        \u062F\u0631 \u0646\u0638\u0631 \u0628\u06AF\u06CC\u0631. {brief2}"
+    shortForm:
+      en: "First option   \xB7   {brief0}\nSecond option   \xB7   {brief1}"
+      fa: "\u0631\u0627\u0647 \u0627\u0648\u0644   \xB7   {brief0}\n\u0631\u0627\u0647
+        \u062F\u0648\u0645   \xB7   {brief1}"
+    positions:
+    - label:
+        en: Option A
+        fa: "\u0631\u0627\u0647 \u0627\u0648\u0644"
+      hint:
+        en: Consider what accepting the first option would involve.
+        fa: "\u0627\u06AF\u0631 \u0631\u0627\u0647 \u0627\u0648\u0644 \u0631\u0627
+          \u0627\u0646\u062A\u062E\u0627\u0628 \u06A9\u0646\u06CC\u060C \u062F\u0631
+          \u0632\u0646\u062F\u06AF\u06CC \u0631\u0648\u0632\u0645\u0631\u0647\u200C\u0627\u062A
+          \u0686\u0647 \u062A\u063A\u06CC\u06CC\u0631\u06CC \u0631\u062E \u0645\u06CC\u200C\u062F\u0647\u062F\u061F"
+      x: -1
+      y: 0
+      turn: 0
+    - label:
+        en: Option B
+        fa: "\u0631\u0627\u0647 \u062F\u0648\u0645"
+      hint:
+        en: Consider what the second option offers or costs.
+        fa: "\u0627\u06AF\u0631 \u0631\u0627\u0647 \u062F\u0648\u0645 \u0631\u0627
+          \u0627\u0646\u062A\u062E\u0627\u0628 \u06A9\u0646\u06CC\u060C \u062F\u0631
+          \u0632\u0646\u062F\u06AF\u06CC \u0631\u0648\u0632\u0645\u0631\u0647\u200C\u0627\u062A
+          \u0686\u0647 \u062A\u063A\u06CC\u06CC\u0631\u06CC \u0631\u062E \u0645\u06CC\u200C\u062F\u0647\u062F\u061F"
+      x: 1
+      y: 0
+      turn: 0
+    - label:
+        en: What matters
+        fa: "\u0645\u0639\u06CC\u0627\u0631 \u0627\u0646\u062A\u062E\u0627\u0628"
+      hint:
+        en: Apply this same standard to both options.
+        fa: "\u06A9\u062F\u0627\u0645 \u06AF\u0632\u06CC\u0646\u0647 \u0628\u0627
+          \u0686\u06CC\u0632\u06CC \u06A9\u0647 \u0628\u0631\u0627\u06CC\u062A \u0645\u0647\u0645\u200C\u062A\u0631
+          \u0627\u0633\u062A \u0633\u0627\u0632\u06AF\u0627\u0631\u062A\u0631 \u0627\u0633\u062A\u061F"
+      x: 0
+      y: 1.16
+      turn: 0
+    binary: 0
+    focus: 2

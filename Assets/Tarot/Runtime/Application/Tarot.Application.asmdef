@@ -1,0 +1,10 @@
+{
+  "name": "Tarot.Application",
+  "rootNamespace": "Tarot.Application",
+  "references": [
+    "Tarot.Core",
+    "Tarot.Audio",
+    "Tarot.Data",
+    "Tarot.Persistence"
+  ]
+}

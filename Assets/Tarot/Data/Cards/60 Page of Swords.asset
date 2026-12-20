@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc689d1915aad8149804674ec7cd6657, type: 3}
+  m_Name: 60 Page of Swords
+  m_EditorClassIdentifier: Tarot.Game::Tarot.Game.CardDefinition
+  data:
+    id: 60
+    suit: 3
+    rank: 11
+    name:
+      en: Page of Swords
+      fa: "\u067E\u06CC\u0627\u0645\u200C\u0622\u0648\u0631 \u0634\u0645\u0634\u06CC\u0631"
+    symbol:
+      en: A young figure facing the wind
+      fa: "\u062C\u0648\u0627\u0646 \u0631\u0648 \u0628\u0647 \u0628\u0627\u062F"
+    upright:
+      theme:
+        en: Curiosity
+        fa: "\u067E\u0631\u0633\u06CC\u062F\u0646 \u0633\u0624\u0627\u0644 \u062F\u0642\u06CC\u0642"
+      insight:
+        en: A careful question can uncover a useful detail.
+        fa: "\u0634\u0627\u06CC\u062F \u06CC\u06A9 \u0646\u06A9\u062A\u0647\u0654
+          \u06A9\u0648\u0686\u06A9 \u06A9\u0647 \u0627\u0632 \u0642\u0644\u0645 \u0627\u0641\u062A\u0627\u062F\u0647
+          \u062C\u0648\u0627\u0628 \u0633\u0624\u0627\u0644\u062A \u0631\u0627 \u062A\u063A\u06CC\u06CC\u0631
+          \u062F\u0647\u062F. \u06A9\u0646\u062C\u06A9\u0627\u0648\u06CC \u0627\u06CC\u0646\u062C\u0627
+          \u0628\u0647 \u06A9\u0627\u0631\u062A \u0645\u06CC\u200C\u0622\u06CC\u062F."
+      step:
+        en: Ask one follow-up question before deciding.
+        fa: "\u062F\u0631\u0628\u0627\u0631\u0647\u0654 \u0645\u0628\u0647\u0645\u200C\u062A\u0631\u06CC\u0646
+          \u0642\u0633\u0645\u062A \u0645\u0627\u062C\u0631\u0627 \u06CC\u06A9 \u0633\u0624\u0627\u0644
+          \u0628\u067E\u0631\u0633 \u06A9\u0647 \u062C\u0648\u0627\u0628\u0634 \u0628\u0627
+          \u0645\u062B\u0627\u0644 \u0631\u0648\u0634\u0646 \u0634\u0648\u062F."
+      question:
+        en: Which detail have I yet to ask about?
+        fa: "\u06A9\u062F\u0627\u0645 \u062C\u0632\u0626\u06CC\u0627\u062A \u0631\u0627
+          \u0647\u0646\u0648\u0632 \u0646\u067E\u0631\u0633\u06CC\u062F\u0647\u200C\u0627\u0645\u061F"
+      brief:
+        en: A careful question can uncover a useful detail.
+        fa: "\u062C\u0648\u0627\u0628 \u06CC\u06A9 \u0633\u0624\u0627\u0644 \u062F\u0642\u06CC\u0642
+          \u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u062F \u0646\u062A\u06CC\u062C\u0647\u0654
+          \u062A\u0635\u0645\u06CC\u0645\u062A \u0631\u0627 \u0639\u0648\u0636 \u06A9\u0646\u062F."
+      lean: '?'
+      lens: verify
+    reversed:
+      theme:
+        en: Unverified news
+        fa: "\u062E\u0628\u0631 \u062A\u0623\u06CC\u06CC\u062F\u0646\u0634\u062F\u0647"
+      insight:
+        en: A story may have changed as it spread.
+        fa: "\u0645\u0645\u06A9\u0646 \u0627\u0633\u062A \u062E\u0628\u0631\u06CC
+          \u062F\u0631 \u062C\u0631\u06CC\u0627\u0646 \u0646\u0642\u0644 \u0634\u062F\u0646
+          \u062A\u063A\u06CC\u06CC\u0631 \u06A9\u0631\u062F\u0647 \u0628\u0627\u0634\u062F.
+          \u062A\u0635\u0645\u06CC\u0645 \u06AF\u0631\u0641\u062A\u0646 \u0628\u0631
+          \u0627\u0633\u0627\u0633 \u0622\u0646 \u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u062F
+          \u062A\u0648 \u0631\u0627 \u0628\u0647 \u0627\u0634\u062A\u0628\u0627\u0647
+          \u0628\u06CC\u0646\u062F\u0627\u0632\u062F."
+      step:
+        en: Check where a claim came from before repeating it.
+        fa: "\u062E\u0628\u0631 \u0631\u0627 \u0627\u0632 \u0645\u0646\u0628\u0639
+          \u0627\u0635\u0644\u06CC \u0628\u0631\u0631\u0633\u06CC \u06A9\u0646 \u0648
+          \u062A\u0627 \u0622\u0646 \u0632\u0645\u0627\u0646 \u0622\u0646 \u0631\u0627
+          \u0628\u0631\u0627\u06CC \u062F\u06CC\u06AF\u0631\u06CC \u0646\u0642\u0644
+          \u0646\u06A9\u0646."
+      question:
+        en: Who did this news come from originally?
+        fa: "\u0645\u0646\u0628\u0639 \u0627\u0635\u0644\u06CC \u0627\u06CC\u0646
+          \u062E\u0628\u0631 \u06A9\u06CC\u0633\u062A\u061F"
+      brief:
+        en: A story may have changed as it spread.
+        fa: "\u062A\u0627 \u0627\u0635\u0644 \u062E\u0628\u0631 \u0631\u0627 \u0646\u0634\u0646\u06CC\u062F\u0647\u200C\u0627\u06CC\u060C
+          \u0628\u0631 \u0627\u0633\u0627\u0633 \u0622\u0646 \u062A\u0635\u0645\u06CC\u0645
+          \u0646\u06AF\u06CC\u0631."
+      lean: '-'
+      lens: verify
+  face: {fileID: 2800000, guid: 3aa14939ece008e4eaebf39ba6fa69d3, type: 3}

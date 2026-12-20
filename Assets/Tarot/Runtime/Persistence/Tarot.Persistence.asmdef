@@ -1,0 +1,7 @@
+{
+  "name": "Tarot.Persistence",
+  "rootNamespace": "Tarot.Persistence",
+  "references": [
+    "Tarot.Core"
+  ]
+}

@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2092a70842f0e134d9011cdce6fe10ca, type: 3}
+  m_Name: yes
+  m_EditorClassIdentifier: Tarot.Game::Tarot.Game.SpreadDefinition
+  data:
+    id: yes
+    inputHint: yesHint
+    name:
+      en: Yes or No
+      fa: "\u0628\u0644\u0647 \u06CC\u0627 \u062E\u06CC\u0631"
+    description:
+      en: A symbolic yes, no or maybe
+      fa: "\u06CC\u06A9 \u0633\u0624\u0627\u0644 \u0628\u0627 \u062C\u0648\u0627\u0628
+        \u0628\u0644\u0647 \u06CC\u0627 \u062E\u06CC\u0631 \u062F\u0631 \u0646\u0638\u0631
+        \u0628\u06AF\u06CC\u0631"
+    summary:
+      en: '{insight0}'
+      fa: '{insight0}'
+    action:
+      en: '{step0}'
+      fa: '{step0}'
+    shortForm:
+      en: '{brief0}'
+      fa: '{brief0}'
+    positions:
+    - label:
+        en: Answer
+        fa: "\u067E\u0627\u0633\u062E \u06A9\u0627\u0631\u062A"
+      hint:
+        en: This is a symbolic leaning. Check it against what you know.
+        fa: "\u0686\u0647 \u0627\u0637\u0644\u0627\u0639\u0627\u062A\u06CC \u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u062F
+          \u062C\u0648\u0627\u0628 \u0648\u0627\u0642\u0639\u06CC \u0633\u0624\u0627\u0644\u062A
+          \u0631\u0627 \u0639\u0648\u0636 \u06A9\u0646\u062F\u061F"
+      x: 0
+      y: 0
+      turn: 0
+    binary: 1
+    focus: 0

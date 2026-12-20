@@ -1,0 +1,392 @@
+[
+  {
+    "name": "00-TheFool.webp",
+    "sha": "7cb552655ec79276a29006cd92eadad4cdadba75",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/00-TheFool.webp"
+  },
+  {
+    "name": "01-TheMagician.webp",
+    "sha": "3d133269a03b1f872d0802d4a03041ada8e45c30",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/01-TheMagician.webp"
+  },
+  {
+    "name": "02-TheHighPriestess.webp",
+    "sha": "774f41d74bd839861e3f684c5bcad2e3c7fc1346",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/02-TheHighPriestess.webp"
+  },
+  {
+    "name": "03-TheEmpress.webp",
+    "sha": "163a09f0618a93f415e34d0f28cb26e577f41644",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/03-TheEmpress.webp"
+  },
+  {
+    "name": "04-TheEmperor.webp",
+    "sha": "f97ca7de358cb2120af4cc20aaaa7af8efc28033",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/04-TheEmperor.webp"
+  },
+  {
+    "name": "05-TheHierophant.webp",
+    "sha": "f39daba408b067cc56054e1ee80274e373ed7633",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/05-TheHierophant.webp"
+  },
+  {
+    "name": "06-TheLovers.webp",
+    "sha": "454082047d1243a3f6bf1d1a0850a7827754a4ff",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/06-TheLovers.webp"
+  },
+  {
+    "name": "07-TheChariot.webp",
+    "sha": "7a2abbead1d0219dfe1fea77687d0f02a3097875",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/07-TheChariot.webp"
+  },
+  {
+    "name": "08-Strength.webp",
+    "sha": "d7bb83642cf0dfd372e03fde6d311f6b930d081d",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/08-Strength.webp"
+  },
+  {
+    "name": "09-TheHermit.webp",
+    "sha": "70be09c09cb60bd3feea24738ea3bace43275edf",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/09-TheHermit.webp"
+  },
+  {
+    "name": "10-WheelOfFortune.webp",
+    "sha": "4674de3d02cf621f031ea2fed869e46e61e8fab1",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/10-WheelOfFortune.webp"
+  },
+  {
+    "name": "11-Justice.webp",
+    "sha": "bac41003ebaeacf9b1460dbe8fab280fae115e7c",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/11-Justice.webp"
+  },
+  {
+    "name": "12-TheHangedMan.webp",
+    "sha": "3897a3f6a22d96f6c7b0cd66974fb4385a9d864d",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/12-TheHangedMan.webp"
+  },
+  {
+    "name": "13-Death.webp",
+    "sha": "6ee50d43768e4a4cb5a8c792b7140f5619242e9d",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/13-Death.webp"
+  },
+  {
+    "name": "14-Temperance.webp",
+    "sha": "7ac03df790bf4178bd2b1aa359a595f8ea1dc8d8",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/14-Temperance.webp"
+  },
+  {
+    "name": "15-TheDevil.webp",
+    "sha": "903dd975449eb822f373b53b40214dbdc6ff7dba",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/15-TheDevil.webp"
+  },
+  {
+    "name": "16-TheTower.webp",
+    "sha": "9fad3c1823f674c68042d3e26c4ec8a6598d1460",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/16-TheTower.webp"
+  },
+  {
+    "name": "17-TheStar.webp",
+    "sha": "60064c1823bcbc49a49bf7edea297ec06f8aa4e7",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/17-TheStar.webp"
+  },
+  {
+    "name": "18-TheMoon.webp",
+    "sha": "88056d9ff35cf0b0eb407e3038fd0a9f933723f6",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/18-TheMoon.webp"
+  },
+  {
+    "name": "19-TheSun.webp",
+    "sha": "b48c4ff98d900cdd884fc7c6dd922bc81fa3dc26",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/19-TheSun.webp"
+  },
+  {
+    "name": "20-Judgement.webp",
+    "sha": "1f9b72a621a8d1c7cdb608cbe23816899bbd7586",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/20-Judgement.webp"
+  },
+  {
+    "name": "21-TheWorld.webp",
+    "sha": "37ac06153c48639602a7b25aed72b400c48bf2b8",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/21-TheWorld.webp"
+  },
+  {
+    "name": "Cups01.webp",
+    "sha": "cd84f5d25e5dce423de1d2070ac4b00ec1b7d6b5",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Cups01.webp"
+  },
+  {
+    "name": "Cups02.webp",
+    "sha": "f39558364289fc688950ea6a6bac8a1e62f24cb0",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Cups02.webp"
+  },
+  {
+    "name": "Cups03.webp",
+    "sha": "2e34239b9def394c2001c1559a4630e43347df1c",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Cups03.webp"
+  },
+  {
+    "name": "Cups04.webp",
+    "sha": "d692ef7a5caa8efc0b24c0d57c3e6e462d5e3696",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Cups04.webp"
+  },
+  {
+    "name": "Cups05.webp",
+    "sha": "b75e38075e6200a078985ba318c135c24cf12f8b",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Cups05.webp"
+  },
+  {
+    "name": "Cups06.webp",
+    "sha": "464cbd8d07e35e71e2349bdceeb67a1da7d2dc7c",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Cups06.webp"
+  },
+  {
+    "name": "Cups07.webp",
+    "sha": "8210bb72b6b03205f825a02571c3414c70e2f913",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Cups07.webp"
+  },
+  {
+    "name": "Cups08.webp",
+    "sha": "02955d260a80b7100a7132889aaf313f9486d1a9",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Cups08.webp"
+  },
+  {
+    "name": "Cups09.webp",
+    "sha": "07cbab401eed9192e9c1cfee241600e1f069f5e7",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Cups09.webp"
+  },
+  {
+    "name": "Cups10.webp",
+    "sha": "3c96264b9b4cad31e7fc7f11546b6f9363a8c568",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Cups10.webp"
+  },
+  {
+    "name": "Cups11.webp",
+    "sha": "0d06739de52dad63db37c704148496fa6a53ec68",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Cups11.webp"
+  },
+  {
+    "name": "Cups12.webp",
+    "sha": "fd252ae35ec7fb52927a91718a0820f706ad3d2b",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Cups12.webp"
+  },
+  {
+    "name": "Cups13.webp",
+    "sha": "73cf736a32efe49ef9bbae40e66c8f8fb23170d4",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Cups13.webp"
+  },
+  {
+    "name": "Cups14.webp",
+    "sha": "6c364bbe4870076ca130d952d3e174f851060d51",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Cups14.webp"
+  },
+  {
+    "name": "Pentacles01.webp",
+    "sha": "10cfbac025730af134e7e0ada485afeacd1f68a5",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Pentacles01.webp"
+  },
+  {
+    "name": "Pentacles02.webp",
+    "sha": "c0c7b229dc6de223ce79f71989a9334531597a79",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Pentacles02.webp"
+  },
+  {
+    "name": "Pentacles03.webp",
+    "sha": "3298ba6eea7834a8f78b7cb147ca248576b2cebd",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Pentacles03.webp"
+  },
+  {
+    "name": "Pentacles04.webp",
+    "sha": "0ec0bea7f8bec1a6a1810cea2e74da39d4f817fb",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Pentacles04.webp"
+  },
+  {
+    "name": "Pentacles05.webp",
+    "sha": "43bc2efd0ff3b8fcda6345f7e572ddef1c189acb",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Pentacles05.webp"
+  },
+  {
+    "name": "Pentacles06.webp",
+    "sha": "a96875ec968a59046dbbea1840e01fbf0bd3936e",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Pentacles06.webp"
+  },
+  {
+    "name": "Pentacles07.webp",
+    "sha": "42c280489541b4495b8aaaaccf06b6aa2e09e6e7",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Pentacles07.webp"
+  },
+  {
+    "name": "Pentacles08.webp",
+    "sha": "ff65dd6bbfa1f813bb1ceb891f61500ff974f2b9",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Pentacles08.webp"
+  },
+  {
+    "name": "Pentacles09.webp",
+    "sha": "5566dc4d72350a76e0b9a61cd506d5b915bdc71c",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Pentacles09.webp"
+  },
+  {
+    "name": "Pentacles10.webp",
+    "sha": "f349bcea8fed9661877d301d1f1584fd80fe485d",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Pentacles10.webp"
+  },
+  {
+    "name": "Pentacles11.webp",
+    "sha": "71b8523ee78d59347af52430035cc5722ef9c8dc",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Pentacles11.webp"
+  },
+  {
+    "name": "Pentacles12.webp",
+    "sha": "5815d237b7c914f8fd0d9889691d9b6bd8cba175",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Pentacles12.webp"
+  },
+  {
+    "name": "Pentacles13.webp",
+    "sha": "9c513e2c994581de86bf733ce7a7dc4666760567",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Pentacles13.webp"
+  },
+  {
+    "name": "Pentacles14.webp",
+    "sha": "89b6a7b589e0a1e476cf92ee5c494e4d12caccdd",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Pentacles14.webp"
+  },
+  {
+    "name": "Swords01.webp",
+    "sha": "6c1f0f610018358d36d064f5d76705514ce784b2",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Swords01.webp"
+  },
+  {
+    "name": "Swords02.webp",
+    "sha": "2feda589ab4e0e537829300877ebffc3de352137",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Swords02.webp"
+  },
+  {
+    "name": "Swords03.webp",
+    "sha": "e7ca1ed5c5bd3a72aa8d2ae5ab97648b52bb7c3c",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Swords03.webp"
+  },
+  {
+    "name": "Swords04.webp",
+    "sha": "bcab25f9891175453eedb2ff76eaa8c65af6d1fd",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Swords04.webp"
+  },
+  {
+    "name": "Swords05.webp",
+    "sha": "1f1397c1453a0c13d0489e971f6b02a362fe4982",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Swords05.webp"
+  },
+  {
+    "name": "Swords06.webp",
+    "sha": "15e43d591a6ef7d3cb7582c1e8e482b88292e1cf",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Swords06.webp"
+  },
+  {
+    "name": "Swords07.webp",
+    "sha": "9e07b2ced83ff27a56d33c2eb49908c80dd98d0c",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Swords07.webp"
+  },
+  {
+    "name": "Swords08.webp",
+    "sha": "a30337e67d34c7951a865958c53717d93be4a3e9",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Swords08.webp"
+  },
+  {
+    "name": "Swords09.webp",
+    "sha": "881335e2210fb8dff2e2de96bfbcb96b1633413b",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Swords09.webp"
+  },
+  {
+    "name": "Swords10.webp",
+    "sha": "cf328fbd36f06468f41102eaf8dd8199976a32e6",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Swords10.webp"
+  },
+  {
+    "name": "Swords11.webp",
+    "sha": "4522423bb73bebe51dae5753788f4339df461b29",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Swords11.webp"
+  },
+  {
+    "name": "Swords12.webp",
+    "sha": "9f777d70d8e90f7e2ef4c7f9a9b10c66143578a5",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Swords12.webp"
+  },
+  {
+    "name": "Swords13.webp",
+    "sha": "717d550f3783a396980dd0f74d419d3ee6b6f90b",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Swords13.webp"
+  },
+  {
+    "name": "Swords14.webp",
+    "sha": "aa0850a6af5b75ba840075ac35a381bf463468ec",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Swords14.webp"
+  },
+  {
+    "name": "Wands01.webp",
+    "sha": "7cb776414ecf7473226f91f62d40cc7e0a326260",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Wands01.webp"
+  },
+  {
+    "name": "Wands02.webp",
+    "sha": "9403b26304ca9be28cc611ee4e4bb5a654180447",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Wands02.webp"
+  },
+  {
+    "name": "Wands03.webp",
+    "sha": "4f2c6ca46f105c7e775f5b1a915795148fc8d5eb",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Wands03.webp"
+  },
+  {
+    "name": "Wands04.webp",
+    "sha": "19aee560c95d5051ec6420e45d53e5edcc8a4ec4",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Wands04.webp"
+  },
+  {
+    "name": "Wands05.webp",
+    "sha": "50cd77943f8aef5f8e733137f444cc796e76d690",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Wands05.webp"
+  },
+  {
+    "name": "Wands06.webp",
+    "sha": "84077efc9630f41b3f0f28e5767862a50ac33a32",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Wands06.webp"
+  },
+  {
+    "name": "Wands07.webp",
+    "sha": "9aadf79dbe7b2ac5aa340193df15a0801563fae7",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Wands07.webp"
+  },
+  {
+    "name": "Wands08.webp",
+    "sha": "ce7309e380d2fefcab3548fda0fcdc2c729d6d11",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Wands08.webp"
+  },
+  {
+    "name": "Wands09.webp",
+    "sha": "03cdd918d88aa0a51fad8689486069110d472ab8",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Wands09.webp"
+  },
+  {
+    "name": "Wands10.webp",
+    "sha": "696bdc486d0aa65b9cc3886c95f29d64613317a9",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Wands10.webp"
+  },
+  {
+    "name": "Wands11.webp",
+    "sha": "82ee2f32cd8ec0157dad99b91f71ecd6d264833d",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Wands11.webp"
+  },
+  {
+    "name": "Wands12.webp",
+    "sha": "98069ca828efd3fd85f79c16eb45c81bee476436",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Wands12.webp"
+  },
+  {
+    "name": "Wands13.webp",
+    "sha": "b718118a7082209db0d4d7860f14643b887816c6",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Wands13.webp"
+  },
+  {
+    "name": "Wands14.webp",
+    "sha": "270c3387f5cc76d964ac6dd317a7e98943bfb225",
+    "url": "https://raw.githubusercontent.com/TaroSchenker/tarot-card-data/main/images/Wands14.webp"
+  }
+]

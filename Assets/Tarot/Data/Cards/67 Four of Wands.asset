@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc689d1915aad8149804674ec7cd6657, type: 3}
+  m_Name: 67 Four of Wands
+  m_EditorClassIdentifier: Tarot.Game::Tarot.Game.CardDefinition
+  data:
+    id: 67
+    suit: 4
+    rank: 4
+    name:
+      en: Four of Wands
+      fa: "\u0686\u0647\u0627\u0631 \u0686\u0648\u0628\u200C\u062F\u0633\u062A"
+    symbol:
+      en: A garland over a celebration
+      fa: "\u0637\u0627\u0642 \u06AF\u0644 \u0648 \u062C\u0634\u0646"
+    upright:
+      theme:
+        en: A milestone
+        fa: "\u0634\u0627\u062F\u06CC \u0627\u0632 \u0631\u0633\u06CC\u062F\u0646
+          \u0628\u0647 \u06CC\u06A9 \u0647\u062F\u0641 \u0645\u0634\u062A\u0631\u06A9"
+      insight:
+        en: A shared achievement can strengthen a group.
+        fa: "\u0645\u0645\u06A9\u0646 \u0627\u0633\u062A \u0622\u0646\u200C\u0642\u062F\u0631
+          \u062F\u0631\u06AF\u06CC\u0631 \u0645\u0631\u062D\u0644\u0647\u0654 \u0628\u0639\u062F
+          \u0628\u0627\u0634\u06CC \u06A9\u0647 \u0641\u0631\u0635\u062A \u0644\u0630\u062A
+          \u0628\u0631\u062F\u0646 \u0627\u0632 \u0686\u06CC\u0632\u06CC \u0631\u0627
+          \u06A9\u0647 \u0628\u0627 \u0647\u0645 \u0633\u0627\u062E\u062A\u0647\u200C\u0627\u06CC\u062F
+          \u0627\u0632 \u062F\u0633\u062A \u0628\u062F\u0647\u06CC."
+      step:
+        en: Thank someone who helped you reach this point.
+        fa: "\u0628\u0647 \u06CC\u06A9\u06CC \u0627\u0632 \u0647\u0645\u0631\u0627\u0647\u0627\u0646\u062A
+          \u0628\u06AF\u0648 \u06A9\u062F\u0627\u0645 \u06A9\u0645\u06A9\u0634 \u0628\u0627\u0639\u062B
+          \u0634\u062F \u0628\u0647 \u0627\u06CC\u0646\u062C\u0627 \u0628\u0631\u0633\u06CC."
+      question:
+        en: Who would I like to celebrate this with?
+        fa: "\u0627\u06CC\u0646 \u0645\u0648\u0641\u0642\u06CC\u062A \u0631\u0627
+          \u0628\u0627 \u0686\u0647 \u06A9\u0633\u06CC \u062F\u0648\u0633\u062A \u062F\u0627\u0631\u0645
+          \u062C\u0634\u0646 \u0628\u06AF\u06CC\u0631\u0645\u061F"
+      brief:
+        en: A shared achievement can strengthen a group.
+        fa: "\u0628\u0647 \u0645\u0631\u062D\u0644\u0647\u200C\u0627\u06CC \u0631\u0633\u06CC\u062F\u0647\u200C\u0627\u06CC\u062F
+          \u06A9\u0647 \u0627\u0631\u0632\u0634 \u062C\u0634\u0646 \u06AF\u0631\u0641\u062A\u0646
+          \u0628\u0627 \u0647\u0645 \u0631\u0627 \u062F\u0627\u0631\u062F."
+      lean: +
+      lens: help
+    reversed:
+      theme:
+        en: Tension at home
+        fa: "\u0647\u0645\u0627\u0647\u0646\u06AF \u0646\u0628\u0648\u062F\u0646
+          \u0627\u0639\u0636\u0627\u06CC \u062C\u0645\u0639"
+      insight:
+        en: People may have different ideas of what makes a space welcoming.
+        fa: "\u0634\u0627\u06CC\u062F \u062F\u0631\u0628\u0627\u0631\u0647\u0654
+          \u06CC\u06A9 \u0628\u0631\u0646\u0627\u0645\u0647\u0654 \u0645\u0634\u062A\u0631\u06A9
+          \u0647\u0631 \u06A9\u0633\u06CC \u0627\u0646\u062A\u0638\u0627\u0631 \u0645\u062A\u0641\u0627\u0648\u062A\u06CC
+          \u062F\u0627\u0631\u062F\u060C \u062D\u062A\u06CC \u0627\u06AF\u0631 \u062F\u0631
+          \u0638\u0627\u0647\u0631 \u0647\u0645\u0647 \u0645\u0648\u0627\u0641\u0642
+          \u0628\u0627\u0634\u0646\u062F."
+      step:
+        en: Agree on one shared routine that works for everyone.
+        fa: "\u0627\u0632 \u0647\u0631 \u0646\u0641\u0631 \u0628\u067E\u0631\u0633
+          \u0628\u0631\u0627\u06CC \u0627\u06CC\u0646\u06A9\u0647 \u062F\u0631 \u0627\u06CC\u0646
+          \u0628\u0631\u0646\u0627\u0645\u0647 \u0627\u062D\u0633\u0627\u0633 \u0631\u0627\u062D\u062A\u06CC
+          \u06A9\u0646\u062F \u0686\u0647 \u0686\u06CC\u0632\u06CC \u0644\u0627\u0632\u0645
+          \u062F\u0627\u0631\u062F."
+      question:
+        en: What would help me feel at ease in the group?
+        fa: "\u0628\u0631\u0627\u06CC \u0631\u0627\u062D\u062A \u0628\u0648\u062F\u0646
+          \u062F\u0631 \u062C\u0645\u0639 \u0628\u0647 \u0686\u0647 \u0686\u06CC\u0632\u06CC
+          \u0646\u06CC\u0627\u0632 \u062F\u0627\u0631\u0645\u061F"
+      brief:
+        en: People may have different ideas of what makes a space welcoming.
+        fa: "\u0647\u0631 \u06A9\u0633 \u0627\u0632 \u0628\u0631\u0646\u0627\u0645\u0647\u0654
+          \u0645\u0634\u062A\u0631\u06A9 \u0627\u0646\u062A\u0638\u0627\u0631 \u0645\u062A\u0641\u0627\u0648\u062A\u06CC
+          \u062F\u0627\u0631\u062F."
+      lean: '?'
+      lens: talk
+  face: {fileID: 2800000, guid: 6e75718e6d2bf664ab7b7ee5252245cc, type: 3}

@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc689d1915aad8149804674ec7cd6657, type: 3}
+  m_Name: 41 Six of Pentacles
+  m_EditorClassIdentifier: Tarot.Game::Tarot.Game.CardDefinition
+  data:
+    id: 41
+    suit: 2
+    rank: 6
+    name:
+      en: Six of Pentacles
+      fa: "\u0634\u0634 \u0633\u06A9\u0647"
+    symbol:
+      en: "Scales in a giver\u2019s hand"
+      fa: "\u062A\u0631\u0627\u0632\u0648 \u062F\u0631 \u062F\u0633\u062A \u0628\u062E\u0634\u0646\u062F\u0647"
+    upright:
+      theme:
+        en: Fair exchange
+        fa: "\u062A\u0648\u0627\u0641\u0642 \u062F\u0631\u0628\u0627\u0631\u0647\u0654
+          \u06A9\u0645\u06A9 \u0645\u062A\u0642\u0627\u0628\u0644"
+      insight:
+        en: A healthy exchange lets both people set terms.
+        fa: "\u0648\u0642\u062A\u06CC \u06CC\u06A9 \u0646\u0641\u0631 \u06A9\u0645\u06A9
+          \u0645\u06CC\u200C\u06A9\u0646\u062F \u0648 \u062F\u06CC\u06AF\u0631\u06CC
+          \u06A9\u0645\u06A9 \u0645\u06CC\u200C\u06AF\u06CC\u0631\u062F\u060C \u0631\u0648\u0634\u0646
+          \u0628\u0648\u062F\u0646 \u0627\u0646\u062A\u0638\u0627\u0631 \u0647\u0631
+          \u062F\u0648 \u0627\u0632 \u062F\u0644\u062E\u0648\u0631\u06CC \u0628\u0639\u062F\u06CC
+          \u062C\u0644\u0648\u06AF\u06CC\u0631\u06CC \u0645\u06CC\u200C\u06A9\u0646\u062F."
+      step:
+        en: Check that each person is comfortable with the arrangement.
+        fa: "\u0642\u0628\u0644 \u0627\u0632 \u0642\u0628\u0648\u0644 \u06CC\u0627
+          \u067E\u06CC\u0634\u0646\u0647\u0627\u062F \u06A9\u0645\u06A9\u060C \u062F\u0631\u0628\u0627\u0631\u0647\u0654
+          \u0645\u062F\u062A \u0622\u0646 \u0648 \u0627\u06CC\u0646\u06A9\u0647 \u0622\u06CC\u0627
+          \u0686\u06CC\u0632\u06CC \u062F\u0631 \u0639\u0648\u0636 \u0627\u0646\u062A\u0638\u0627\u0631
+          \u0645\u06CC\u200C\u0631\u0648\u062F \u0635\u062D\u0628\u062A \u06A9\u0646."
+      question:
+        en: What do we each expect in return for this help?
+        fa: "\u0647\u0631 \u06A9\u062F\u0627\u0645 \u0627\u0632 \u0645\u0627 \u062F\u0631
+          \u0628\u0631\u0627\u0628\u0631 \u0627\u06CC\u0646 \u06A9\u0645\u06A9 \u0686\u0647
+          \u0627\u0646\u062A\u0638\u0627\u0631\u06CC \u062F\u0627\u0631\u06CC\u0645\u061F"
+      brief:
+        en: A healthy exchange lets both people set terms.
+        fa: "\u0627\u06AF\u0631 \u0627\u0646\u062A\u0638\u0627\u0631 \u062F\u0648
+          \u0637\u0631\u0641 \u0631\u0648\u0634\u0646 \u0628\u0627\u0634\u062F\u060C
+          \u0627\u06CC\u0646 \u06A9\u0645\u06A9 \u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u062F
+          \u0628\u0647 \u0646\u0641\u0639 \u0647\u0631 \u062F\u0648 \u0628\u0627\u0634\u062F."
+      lean: +
+      lens: talk
+    reversed:
+      theme:
+        en: Strings attached
+        fa: "\u06A9\u0645\u06A9\u06CC \u06A9\u0647 \u0634\u0631\u0637 \u067E\u0646\u0647\u0627\u0646
+          \u062F\u0627\u0631\u062F"
+      insight:
+        en: A favor may come with an unspoken expectation.
+        fa: "\u0645\u0645\u06A9\u0646 \u0627\u0633\u062A \u0628\u0639\u062F \u0627\u0632
+          \u062F\u0631\u06CC\u0627\u0641\u062A \u06CC\u06A9 \u0644\u0637\u0641\u060C
+          \u0627\u062D\u0633\u0627\u0633 \u06A9\u0646\u06CC \u0628\u0627\u06CC\u062F
+          \u0628\u0647 \u062F\u0631\u062E\u0648\u0627\u0633\u062A\u06CC \u062C\u0648\u0627\u0628
+          \u0645\u062B\u0628\u062A \u0628\u062F\u0647\u06CC \u06A9\u0647 \u0642\u0628\u0644\u0627\u064B
+          \u062F\u0631\u0628\u0627\u0631\u0647\u200C\u0627\u0634 \u062A\u0648\u0627\u0641\u0642
+          \u0646\u06A9\u0631\u062F\u0647 \u0628\u0648\u062F\u06CC\u062F."
+      step:
+        en: Ask what is expected in return.
+        fa: "\u0627\u0632 \u0637\u0631\u0641 \u0645\u0642\u0627\u0628\u0644 \u0628\u067E\u0631\u0633
+          \u062F\u0631 \u0642\u0628\u0627\u0644 \u0627\u06CC\u0646 \u06A9\u0645\u06A9
+          \u062F\u0642\u06CC\u0642\u0627\u064B \u0686\u0647 \u0627\u0646\u062A\u0638\u0627\u0631\u06CC
+          \u062F\u0627\u0631\u062F."
+      question:
+        en: Is there an unspoken condition attached to this help?
+        fa: "\u0622\u06CC\u0627 \u0634\u0631\u0637\u06CC \u0647\u0645\u0631\u0627\u0647
+          \u0627\u06CC\u0646 \u06A9\u0645\u06A9 \u0647\u0633\u062A \u06A9\u0647 \u0647\u0646\u0648\u0632
+          \u062F\u0631\u0628\u0627\u0631\u0647\u200C\u0627\u0634 \u062D\u0631\u0641
+          \u0646\u0632\u062F\u0647\u200C\u0627\u06CC\u0645\u061F"
+      brief:
+        en: A favor may come with an unspoken expectation.
+        fa: "\u067E\u06CC\u0634 \u0627\u0632 \u0642\u0628\u0648\u0644 \u06A9\u0645\u06A9\u060C
+          \u0645\u0637\u0645\u0626\u0646 \u0634\u0648 \u0628\u0639\u062F\u0627\u064B
+          \u062F\u0631 \u0639\u0648\u0636 \u0622\u0646 \u0686\u0647 \u0686\u06CC\u0632\u06CC
+          \u0627\u0632 \u062A\u0648 \u0645\u06CC\u200C\u062E\u0648\u0627\u0647\u0646\u062F."
+      lean: '-'
+      lens: boundary
+  face: {fileID: 2800000, guid: 35232b7aeb622e94993a754a8eca8c2f, type: 3}

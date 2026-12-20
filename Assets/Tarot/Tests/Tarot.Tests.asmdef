@@ -1,0 +1,21 @@
+{
+  "name": "Tarot.Tests",
+  "rootNamespace": "Tarot.Tests",
+  "references": [
+    "Tarot.Core",
+    "Tarot.LocalAI",
+    "Tarot.Application",
+    "Tarot.Data",
+    "Tarot.Audio",
+    "Tarot.Persistence",
+    "Tarot.Motion",
+    "Tarot.Table",
+    "Unity.TextMeshPro"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

@@ -1,0 +1,110 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e701d90cc4642a343953c27970bae67a, type: 3}
+  m_Name: Style
+  m_EditorClassIdentifier: Tarot.Game::Tarot.Game.TableStyle
+  tent: {fileID: 2800000, guid: f09aed5e256ba0d4ca83d1cd222028a0, type: 3}
+  portrait: {fileID: 2800000, guid: 70de46da7a60ee14eab23ac18d314f0b, type: 3}
+  table: {fileID: 2800000, guid: 08d6dc31f947a1d4987cf55feb968ead, type: 3}
+  tableTall: {fileID: 2800000, guid: e733972666502d2499e45078e9590e00, type: 3}
+  back: {fileID: 2800000, guid: fdffc3bf25f921d4cac033dc8741749f, type: 3}
+  salon: {fileID: 2800000, guid: 28cb9e4da7683174ba80b77591218a32, type: 3}
+  salonTall: {fileID: 2800000, guid: b0659d9486584f86b9cf112c4cf0f73f, type: 3}
+  blink: {fileID: 2800000, guid: d38a3eac1f5a4a7aa40d05e7416eabe7, type: 3}
+  seer: {fileID: 2800000, guid: 53de823781956694eb4efc018b6e331c, type: 3}
+  gesture: {fileID: 2800000, guid: b4359301a9dc25b499f40da0eef41b4a, type: 3}
+  tableLeft: {fileID: 2800000, guid: 54dee7b0e08dda449879500098b0a916, type: 3}
+  seerHeight: {x: 0.497, y: 0.452}
+  seerBottom: {x: 0.678, y: 0.645}
+  pointerReach: 0.392
+  print: {fileID: 2100000, guid: 6f233a371d55a4145a9795ef27c3a042, type: 2}
+  backdrop: {fileID: 2100000, guid: 622cc5509083c7147899aebb0492633d, type: 2}
+  orb: {fileID: 2100000, guid: a627e2f16a79b92498da9704819f2fe5, type: 2}
+  shadow: {fileID: 2100000, guid: 7fb8dbe7a7e53354ebcb21d73da3ddbc, type: 2}
+  metal: {fileID: 2100000, guid: bc6cc1f8511793848bb473eec4b3904a, type: 2}
+  body: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  persian: {fileID: 11400000, guid: 0b7efdd804ea69e48815827c23166fdb, type: 2}
+  heading: {fileID: 11400000, guid: 50c1f767946b31345996591d816bb83f, type: 2}
+  panel: {fileID: -4439462007886502357, guid: af62e9e502d958541b872cc922c4d00b, type: 2}
+  pill: {fileID: -1966098992413972229, guid: 5e1e01dcbce9ddb4284bfc48fba4136d, type: 2}
+  gold: {fileID: 1898894682889255772, guid: 1493f02975abbc64f81611b852bcae1b, type: 2}
+  cream: {r: 1, g: 0.9372549, b: 0.8352941, a: 1}
+  goldInk: {r: 1, g: 0.8509804, b: 0.5529412, a: 1}
+  ink: {r: 0.19607843, g: 0.078431375, b: 0.1764706, a: 1}
+  panelTint: {r: 0.11372549, g: 0.05882353, b: 0.19215687, a: 0.9882353}
+  buttonTint: {r: 0.13333334, g: 0.06666667, b: 0.2, a: 0.91764706}
+  aspect: 0.59
+  thickness: 0.032
+  corner: 0.033
+  stackLayers: 4
+  selection:
+    landscape:
+      serializedVersion: 2
+      x: 0.055
+      y: 0.165
+      width: 0.89
+      height: 0.633
+    portrait:
+      serializedVersion: 2
+      x: 0.026
+      y: 0.205
+      width: 0.948
+      height: 0.56
+    gutter: 0.135
+    bend: 0.24
+    roll: 3.2
+    pitch: 5
+    maxHeight: 0.204
+    trayWidth: {x: 0.42, y: 0.89}
+    trayY: {x: 0.895, y: 0.825}
+    trayHeight: {x: 0.119, y: 0.085}
+  mobileRatio: 0.91
+  tableDepth: 14
+  fieldOfView: 34
+  fanSpan: {x: 0.48, y: 0.65}
+  fanSize: {x: 0.231, y: 0.2}
+  fanBend: 0.13
+  fanTilt: 23
+  fanPitch: 28
+  fanYaw: 6
+  homeY: 0.58
+  drawY: 0.54
+  pileY: 0.558
+  spreadY: 0.445
+  miniY: 0.282
+  spreadHeight: 0.48
+  cardHeight: 0.313
+  miniHeight: 0.18
+  orbY: 0.614
+  orbRadius: 0.088
+  orbPortraitY: 0.583
+  baseCanvasHeight: 900
+  portraitWidth: 510
+  textScale: 1
+  segments: 96
+  profile:
+  - {x: 0.27, y: -0.375}
+  - {x: 0.365, y: -0.378}
+  - {x: 0.38, y: -0.398}
+  - {x: 0.35, y: -0.414}
+  - {x: 0.31, y: -0.425}
+  - {x: 0.28, y: -0.456}
+  - {x: 0.34, y: -0.464}
+  - {x: 0.34, y: -0.478}
+  - {x: 0.29, y: -0.49}
+  - {x: 0.275, y: -0.548}
+  - {x: 0.35, y: -0.558}
+  - {x: 0.415, y: -0.568}
+  - {x: 0.433, y: -0.585}
+  - {x: 0.432, y: -0.6}
+  - {x: 0.385, y: -0.61}
+  - {x: 0, y: -0.61}

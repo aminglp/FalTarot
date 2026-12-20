@@ -1,0 +1,10 @@
+{
+  "name": "Tarot.Table",
+  "rootNamespace": "Tarot.Table",
+  "references": [
+    "Tarot.Core",
+    "Tarot.Motion",
+    "Tarot.Data",
+    "UnityEngine.UI"
+  ]
+}

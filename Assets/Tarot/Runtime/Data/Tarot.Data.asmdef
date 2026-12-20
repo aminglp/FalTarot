@@ -1,0 +1,9 @@
+{
+  "name": "Tarot.Data",
+  "rootNamespace": "Tarot.Data",
+  "references": [
+    "Tarot.Audio",
+    "Tarot.Core",
+    "Unity.TextMeshPro"
+  ]
+}

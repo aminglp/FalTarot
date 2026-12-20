@@ -1,0 +1,169 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2092a70842f0e134d9011cdce6fe10ca, type: 3}
+  m_Name: year
+  m_EditorClassIdentifier: Tarot.Game::Tarot.Game.SpreadDefinition
+  data:
+    id: year
+    inputHint: placeholder
+    name:
+      en: Year Ahead
+      fa: "\u0686\u0631\u062E \u0633\u0627\u0644"
+    description:
+      en: Twelve months, starting with this one
+      fa: "\u0627\u0632 \u0645\u0627\u0647 \u062C\u0627\u0631\u06CC \u062A\u0627
+        \u06CC\u0627\u0632\u062F\u0647 \u0645\u0627\u0647 \u0628\u0639\u062F"
+    summary:
+      en: "{insight0}\n\nMonth seven   \xB7   {ask6}\n\nMonth twelve   \xB7   {ask11}"
+      fa: "{insight0}\n\n\u0645\u0627\u0647 \u0647\u0641\u062A\u0645   \xB7   {ask6}\n\n\u0645\u0627\u0647
+        \u062F\u0648\u0627\u0632\u062F\u0647\u0645   \xB7   {ask11}"
+    action:
+      en: '{step0}'
+      fa: '{step0}'
+    shortForm:
+      en: '{brief0}'
+      fa: '{brief0}'
+    positions:
+    - label:
+        en: Month 1
+        fa: "\u0645\u0627\u0647 \u06F1"
+      hint:
+        en: At the end of month 1, check how this idea matched your experience.
+        fa: "\u062F\u0631 \u067E\u0627\u06CC\u0627\u0646 \u0645\u0627\u0647 \u06F1
+          \u0686\u0647 \u062A\u063A\u06CC\u06CC\u0631\u06CC \u0646\u0633\u0628\u062A
+          \u0628\u0647 \u0627\u0628\u062A\u062F\u0627\u06CC \u0645\u0627\u0647 \u0645\u06CC\u200C\u0628\u06CC\u0646\u06CC\u061F"
+      x: 0
+      y: -2.6
+      turn: 0
+    - label:
+        en: Month 2
+        fa: "\u0645\u0627\u0647 \u06F2"
+      hint:
+        en: At the end of month 2, check how this idea matched your experience.
+        fa: "\u062F\u0631 \u067E\u0627\u06CC\u0627\u0646 \u0645\u0627\u0647 \u06F2
+          \u0686\u0647 \u062A\u063A\u06CC\u06CC\u0631\u06CC \u0646\u0633\u0628\u062A
+          \u0628\u0647 \u0627\u0628\u062A\u062F\u0627\u06CC \u0645\u0627\u0647 \u0645\u06CC\u200C\u0628\u06CC\u0646\u06CC\u061F"
+      x: 1.925
+      y: -2.251666
+      turn: 0
+    - label:
+        en: Month 3
+        fa: "\u0645\u0627\u0647 \u06F3"
+      hint:
+        en: At the end of month 3, check how this idea matched your experience.
+        fa: "\u062F\u0631 \u067E\u0627\u06CC\u0627\u0646 \u0645\u0627\u0647 \u06F3
+          \u0686\u0647 \u062A\u063A\u06CC\u06CC\u0631\u06CC \u0646\u0633\u0628\u062A
+          \u0628\u0647 \u0627\u0628\u062A\u062F\u0627\u06CC \u0645\u0627\u0647 \u0645\u06CC\u200C\u0628\u06CC\u0646\u06CC\u061F"
+      x: 3.3341978
+      y: -1.3
+      turn: 0
+    - label:
+        en: Month 4
+        fa: "\u0645\u0627\u0647 \u06F4"
+      hint:
+        en: At the end of month 4, check how this idea matched your experience.
+        fa: "\u062F\u0631 \u067E\u0627\u06CC\u0627\u0646 \u0645\u0627\u0647 \u06F4
+          \u0686\u0647 \u062A\u063A\u06CC\u06CC\u0631\u06CC \u0646\u0633\u0628\u062A
+          \u0628\u0647 \u0627\u0628\u062A\u062F\u0627\u06CC \u0645\u0627\u0647 \u0645\u06CC\u200C\u0628\u06CC\u0646\u06CC\u061F"
+      x: 3.85
+      y: -1.5920408e-16
+      turn: 0
+    - label:
+        en: Month 5
+        fa: "\u0645\u0627\u0647 \u06F5"
+      hint:
+        en: At the end of month 5, check how this idea matched your experience.
+        fa: "\u062F\u0631 \u067E\u0627\u06CC\u0627\u0646 \u0645\u0627\u0647 \u06F5
+          \u0686\u0647 \u062A\u063A\u06CC\u06CC\u0631\u06CC \u0646\u0633\u0628\u062A
+          \u0628\u0647 \u0627\u0628\u062A\u062F\u0627\u06CC \u0645\u0627\u0647 \u0645\u06CC\u200C\u0628\u06CC\u0646\u06CC\u061F"
+      x: 3.3341978
+      y: 1.3
+      turn: 0
+    - label:
+        en: Month 6
+        fa: "\u0645\u0627\u0647 \u06F6"
+      hint:
+        en: At the end of month 6, check how this idea matched your experience.
+        fa: "\u062F\u0631 \u067E\u0627\u06CC\u0627\u0646 \u0645\u0627\u0647 \u06F6
+          \u0686\u0647 \u062A\u063A\u06CC\u06CC\u0631\u06CC \u0646\u0633\u0628\u062A
+          \u0628\u0647 \u0627\u0628\u062A\u062F\u0627\u06CC \u0645\u0627\u0647 \u0645\u06CC\u200C\u0628\u06CC\u0646\u06CC\u061F"
+      x: 1.925
+      y: 2.251666
+      turn: 0
+    - label:
+        en: Month 7
+        fa: "\u0645\u0627\u0647 \u06F7"
+      hint:
+        en: At the end of month 7, check how this idea matched your experience.
+        fa: "\u062F\u0631 \u067E\u0627\u06CC\u0627\u0646 \u0645\u0627\u0647 \u06F7
+          \u0686\u0647 \u062A\u063A\u06CC\u06CC\u0631\u06CC \u0646\u0633\u0628\u062A
+          \u0628\u0647 \u0627\u0628\u062A\u062F\u0627\u06CC \u0645\u0627\u0647 \u0645\u06CC\u200C\u0628\u06CC\u0646\u06CC\u061F"
+      x: 4.7148903e-16
+      y: 2.6
+      turn: 0
+    - label:
+        en: Month 8
+        fa: "\u0645\u0627\u0647 \u06F8"
+      hint:
+        en: At the end of month 8, check how this idea matched your experience.
+        fa: "\u062F\u0631 \u067E\u0627\u06CC\u0627\u0646 \u0645\u0627\u0647 \u06F8
+          \u0686\u0647 \u062A\u063A\u06CC\u06CC\u0631\u06CC \u0646\u0633\u0628\u062A
+          \u0628\u0647 \u0627\u0628\u062A\u062F\u0627\u06CC \u0645\u0627\u0647 \u0645\u06CC\u200C\u0628\u06CC\u0646\u06CC\u061F"
+      x: -1.925
+      y: 2.251666
+      turn: 0
+    - label:
+        en: Month 9
+        fa: "\u0645\u0627\u0647 \u06F9"
+      hint:
+        en: At the end of month 9, check how this idea matched your experience.
+        fa: "\u062F\u0631 \u067E\u0627\u06CC\u0627\u0646 \u0645\u0627\u0647 \u06F9
+          \u0686\u0647 \u062A\u063A\u06CC\u06CC\u0631\u06CC \u0646\u0633\u0628\u062A
+          \u0628\u0647 \u0627\u0628\u062A\u062F\u0627\u06CC \u0645\u0627\u0647 \u0645\u06CC\u200C\u0628\u06CC\u0646\u06CC\u061F"
+      x: -3.3341978
+      y: 1.3
+      turn: 0
+    - label:
+        en: Month 10
+        fa: "\u0645\u0627\u0647 \u06F1\u06F0"
+      hint:
+        en: At the end of month 10, check how this idea matched your experience.
+        fa: "\u062F\u0631 \u067E\u0627\u06CC\u0627\u0646 \u0645\u0627\u0647 \u06F1\u06F0
+          \u0686\u0647 \u062A\u063A\u06CC\u06CC\u0631\u06CC \u0646\u0633\u0628\u062A
+          \u0628\u0647 \u0627\u0628\u062A\u062F\u0627\u06CC \u0645\u0627\u0647 \u0645\u06CC\u200C\u0628\u06CC\u0646\u06CC\u061F"
+      x: -3.85
+      y: 4.7761223e-16
+      turn: 0
+    - label:
+        en: Month 11
+        fa: "\u0645\u0627\u0647 \u06F1\u06F1"
+      hint:
+        en: At the end of month 11, check how this idea matched your experience.
+        fa: "\u062F\u0631 \u067E\u0627\u06CC\u0627\u0646 \u0645\u0627\u0647 \u06F1\u06F1
+          \u0686\u0647 \u062A\u063A\u06CC\u06CC\u0631\u06CC \u0646\u0633\u0628\u062A
+          \u0628\u0647 \u0627\u0628\u062A\u062F\u0627\u06CC \u0645\u0627\u0647 \u0645\u06CC\u200C\u0628\u06CC\u0646\u06CC\u061F"
+      x: -3.3341978
+      y: -1.3
+      turn: 0
+    - label:
+        en: Month 12
+        fa: "\u0645\u0627\u0647 \u06F1\u06F2"
+      hint:
+        en: At the end of month 12, check how this idea matched your experience.
+        fa: "\u062F\u0631 \u067E\u0627\u06CC\u0627\u0646 \u0645\u0627\u0647 \u06F1\u06F2
+          \u0686\u0647 \u062A\u063A\u06CC\u06CC\u0631\u06CC \u0646\u0633\u0628\u062A
+          \u0628\u0647 \u0627\u0628\u062A\u062F\u0627\u06CC \u0645\u0627\u0647 \u0645\u06CC\u200C\u0628\u06CC\u0646\u06CC\u061F"
+      x: -1.925
+      y: -2.251666
+      turn: 0
+    binary: 0
+    focus: 0

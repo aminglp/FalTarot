@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15788b5cbf8fb0241a06d72aa39f460b, type: 3}
+  m_Name: Sound
+  m_EditorClassIdentifier: Tarot.Game::Tarot.Game.SoundPalette
+  volume: 0.38
+  deal: {fileID: 8300000, guid: 3293fddc87d0a964a9de93b48a2d460c, type: 3}
+  reveal: {fileID: 8300000, guid: a25689a4bc351254d8764d7457bd2871, type: 3}
+  shuffle: {fileID: 8300000, guid: d17130ed3ddcb9d42965ec834f4fea7d, type: 3}
+  tap: {fileID: 8300000, guid: 85c03217b3fbd4a40bd7deab9594588c, type: 3}
+  ambience: {fileID: 8300000, guid: 2b0728625e441d54c94707ef0520fc2e, type: 3}

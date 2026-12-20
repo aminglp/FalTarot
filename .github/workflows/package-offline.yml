@@ -1,0 +1,54 @@
+name: Assemble the verified offline Windows archive
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: offline-windows-v5
+
+jobs:
+  package:
+    if: github.repository == 'aminglp/FalTarot' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      GH_REPO: aminglp/FalTarot
+      GAME: FalTarot-v5-Instant-Windows.zip
+      MODEL: Qwen3.5-4B-Q4_K_M.gguf
+    steps:
+      - name: Fetch the Windows player from the draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download v5 --pattern "$GAME"
+          echo "e7ccbb9584ea735aef6cf1c789408fb6341a8d3579d72e9d3696bf2bc6c3432c  $GAME" | sha256sum --check
+      - name: Fetch and verify the exact model used in the local build
+        run: |
+          curl --fail --location --retry 3 --max-time 720 --output "$MODEL" 'https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q4_K_M.gguf'
+          echo "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4  $MODEL" | sha256sum --check
+      - name: Add the model and check the reassembled game
+        run: |
+          cp "$GAME" FalTarot-v5-Windows.zip
+          python3 - <<'PY'
+          from zipfile import ZipFile, ZIP_STORED
+          import os
+          name = os.environ['MODEL']
+          with ZipFile('FalTarot-v5-Windows.zip','a',allowZip64=True) as z:
+              assert 'LocalAI/' + name not in z.namelist()
+              z.write(name, 'LocalAI/' + name, compress_type=ZIP_STORED)
+          with ZipFile('FalTarot-v5-Windows.zip') as z:
+              assert z.testzip() is None
+              assert len(z.namelist()) == len(set(z.namelist())) == 212
+              assert 'FalTarot.exe' in z.namelist()
+              assert z.getinfo('LocalAI/' + name).file_size == 2740937888
+          PY
+          split --bytes=1400M --numeric-suffixes=1 --suffix-length=3 FalTarot-v5-Windows.zip FalTarot-v5-Windows.zip.
+          cat FalTarot-v5-Windows.zip.001 FalTarot-v5-Windows.zip.002 | cmp - FalTarot-v5-Windows.zip
+          sha256sum "$GAME" FalTarot-v5-Windows.zip.00? FalTarot-v5-Windows.zip "$MODEL" > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+      - name: Attach both parts and checksums to v5
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload v5 FalTarot-v5-Windows.zip.001 FalTarot-v5-Windows.zip.002 SHA256SUMS.txt

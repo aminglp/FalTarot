@@ -1,0 +1,88 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc689d1915aad8149804674ec7cd6657, type: 3}
+  m_Name: 20 Judgement
+  m_EditorClassIdentifier: Tarot.Game::Tarot.Game.CardDefinition
+  data:
+    id: 20
+    suit: 0
+    rank: 20
+    name:
+      en: Judgement
+      fa: "\u062F\u0627\u0648\u0631\u06CC"
+    symbol:
+      en: An angel with a trumpet
+      fa: "\u0634\u06CC\u067E\u0648\u0631 \u0641\u0631\u0634\u062A\u0647"
+    upright:
+      theme:
+        en: A second look
+        fa: "\u062F\u0631\u0633 \u06AF\u0631\u0641\u062A\u0646 \u0627\u0632 \u06CC\u06A9
+          \u062A\u0635\u0645\u06CC\u0645 \u0642\u0628\u0644\u06CC"
+      insight:
+        en: A past experience may offer a useful lesson for this decision.
+        fa: "\u0641\u0631\u0635\u062A \u062A\u0627\u0632\u0647\u200C\u0627\u06CC
+          \u0628\u0631\u0627\u06CC \u062A\u0635\u0645\u06CC\u0645 \u06AF\u0631\u0641\u062A\u0646
+          \u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u062F \u0628\u0647 \u062A\u0648
+          \u0627\u062C\u0627\u0632\u0647 \u0628\u062F\u0647\u062F \u0627\u0634\u062A\u0628\u0627\u0647\u06CC
+          \u0631\u0627 \u06A9\u0647 \u0642\u0628\u0644\u0627\u064B \u0634\u0646\u0627\u062E\u062A\u0647\u200C\u0627\u06CC
+          \u062A\u06A9\u0631\u0627\u0631 \u0646\u06A9\u0646\u06CC."
+      step:
+        en: Write down what you would change if you tried again.
+        fa: "\u06CC\u06A9 \u062A\u0635\u0645\u06CC\u0645 \u0645\u0634\u0627\u0628\u0647
+          \u0631\u0627 \u0645\u0631\u0648\u0631 \u06A9\u0646 \u0648 \u0628\u0646\u0648\u06CC\u0633
+          \u06A9\u062F\u0627\u0645 \u0646\u0634\u0627\u0646\u0647 \u0631\u0627 \u0627\u06CC\u0646
+          \u0628\u0627\u0631 \u0632\u0648\u062F\u062A\u0631 \u062C\u062F\u06CC \u0645\u06CC\u200C\u06AF\u06CC\u0631\u06CC."
+      question:
+        en: What would I decide differently knowing what I know now?
+        fa: "\u0628\u0627 \u062F\u0627\u0646\u0633\u062A\u0647\u200C\u0647\u0627\u06CC
+          \u0627\u0645\u0631\u0648\u0632 \u0686\u0647 \u062A\u0635\u0645\u06CC\u0645\u06CC
+          \u0631\u0627 \u0639\u0648\u0636 \u0645\u06CC\u200C\u06A9\u0631\u062F\u0645\u061F"
+      brief:
+        en: A past experience may offer a useful lesson for this decision.
+        fa: "\u062A\u062C\u0631\u0628\u0647\u0654 \u0642\u0628\u0644\u06CC \u0646\u0634\u0627\u0646
+          \u0645\u06CC\u200C\u062F\u0647\u062F \u0627\u06CC\u0646 \u0628\u0627\u0631
+          \u0686\u0647 \u0686\u06CC\u0632\u06CC \u0631\u0627 \u0628\u0627\u06CC\u062F
+          \u062A\u063A\u06CC\u06CC\u0631 \u0628\u062F\u0647\u06CC."
+      lean: +
+      lens: change
+    reversed:
+      theme:
+        en: Self-criticism
+        fa: "\u06AF\u06CC\u0631 \u06A9\u0631\u062F\u0646 \u062F\u0631 \u0633\u0631\u0632\u0646\u0634
+          \u062E\u0648\u062F"
+      insight:
+        en: Blaming yourself can obscure what you can actually repair.
+        fa: "\u0627\u06AF\u0631 \u0645\u062F\u0627\u0645 \u0628\u0647 \u0627\u0634\u062A\u0628\u0627\u0647\u062A
+          \u0628\u0631\u06AF\u0631\u062F\u06CC\u060C \u0645\u0645\u06A9\u0646 \u0627\u0633\u062A
+          \u0641\u0631\u0635\u062A\u06CC \u0631\u0627 \u06A9\u0647 \u0647\u0646\u0648\u0632
+          \u0628\u0631\u0627\u06CC \u062C\u0628\u0631\u0627\u0646 \u062F\u0627\u0631\u06CC
+          \u0627\u0632 \u062F\u0633\u062A \u0628\u062F\u0647\u06CC."
+      step:
+        en: Choose one practical way to make amends.
+        fa: "\u06CC\u06A9 \u0628\u062E\u0634 \u0642\u0627\u0628\u0644 \u062C\u0628\u0631\u0627\u0646
+          \u0631\u0627 \u0627\u0646\u062A\u062E\u0627\u0628 \u06A9\u0646. \u0627\u06AF\u0631
+          \u06A9\u0633\u06CC \u0627\u0632 \u0622\u0646 \u0622\u0633\u06CC\u0628 \u062F\u06CC\u062F\u0647\u060C
+          \u0628\u067E\u0631\u0633 \u0686\u0647 \u06A9\u0627\u0631\u06CC \u0628\u0631\u0627\u06CC
+          \u062C\u0628\u0631\u0627\u0646 \u0645\u0641\u06CC\u062F \u0627\u0633\u062A."
+      question:
+        en: What could I put right now?
+        fa: "\u0628\u0647 \u062C\u0627\u06CC \u0633\u0631\u0632\u0646\u0634 \u062E\u0648\u062F\u0645
+          \u0686\u0647 \u0686\u06CC\u0632\u06CC \u0631\u0627 \u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u0645
+          \u062C\u0628\u0631\u0627\u0646 \u06A9\u0646\u0645\u061F"
+      brief:
+        en: Blaming yourself can obscure what you can actually repair.
+        fa: "\u0633\u0631\u0632\u0646\u0634 \u06A9\u0631\u062F\u0646 \u062E\u0648\u062F\u062A
+          \u062F\u0627\u0631\u062F \u0641\u0631\u0635\u062A \u062C\u0628\u0631\u0627\u0646
+          \u0631\u0627 \u0627\u0632 \u062A\u0648 \u0645\u06CC\u200C\u06AF\u06CC\u0631\u062F."
+      lean: '?'
+      lens: help
+  face: {fileID: 2800000, guid: d5d2c5703778aeb4e924b0a17097078c, type: 3}

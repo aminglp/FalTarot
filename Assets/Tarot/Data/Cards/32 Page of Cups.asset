@@ -1,0 +1,92 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc689d1915aad8149804674ec7cd6657, type: 3}
+  m_Name: 32 Page of Cups
+  m_EditorClassIdentifier: Tarot.Game::Tarot.Game.CardDefinition
+  data:
+    id: 32
+    suit: 1
+    rank: 11
+    name:
+      en: Page of Cups
+      fa: "\u067E\u06CC\u0627\u0645\u200C\u0622\u0648\u0631 \u062C\u0627\u0645"
+    symbol:
+      en: A fish in a cup
+      fa: "\u0645\u0627\u0647\u06CC \u062F\u0631 \u062C\u0627\u0645"
+    upright:
+      theme:
+        en: A heartfelt message
+        fa: "\u0627\u0628\u0631\u0627\u0632 \u0639\u0644\u0627\u0642\u0647 \u0628\u0627
+          \u06CC\u06A9 \u067E\u06CC\u0627\u0645 \u0633\u0627\u062F\u0647"
+      insight:
+        en: A small expression of affection can open a conversation.
+        fa: "\u06CC\u06A9 \u067E\u06CC\u0627\u0645 \u06A9\u0648\u062A\u0627\u0647
+          \u0648 \u0635\u0627\u062F\u0642\u0627\u0646\u0647 \u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u062F
+          \u0634\u0631\u0648\u0639 \u06AF\u0641\u062A\u200C\u0648\u06AF\u0648\u06CC\u06CC
+          \u0628\u0627\u0634\u062F \u06A9\u0647 \u0645\u062F\u062A\u06CC \u0628\u0647
+          \u062A\u0639\u0648\u06CC\u0642 \u0627\u0646\u062F\u0627\u062E\u062A\u0647\u200C\u0627\u06CC."
+      step:
+        en: Put a feeling into a short note.
+        fa: "\u06CC\u06A9 \u062C\u0645\u0644\u0647 \u062F\u0631\u0628\u0627\u0631\u0647\u0654
+          \u0627\u062D\u0633\u0627\u0633\u062A \u0628\u0646\u0648\u06CC\u0633 \u0648
+          \u0627\u0632 \u0637\u0631\u0641 \u0645\u0642\u0627\u0628\u0644 \u0628\u062E\u0648\u0627\u0647
+          \u0647\u0631 \u0648\u0642\u062A \u0622\u0645\u0627\u062F\u0647 \u0628\u0648\u062F
+          \u067E\u0627\u0633\u062E \u0628\u062F\u0647\u062F."
+      question:
+        en: What simple words could show how I feel?
+        fa: "\u0628\u0631\u0627\u06CC \u0634\u0631\u0648\u0639 \u0627\u06CC\u0646
+          \u06AF\u0641\u062A\u200C\u0648\u06AF\u0648 \u0686\u0647 \u062C\u0645\u0644\u0647\u200C\u0627\u06CC
+          \u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u0645 \u0628\u0646\u0648\u06CC\u0633\u0645\u061F"
+      brief:
+        en: A small expression of affection can open a conversation.
+        fa: "\u06CC\u06A9 \u067E\u06CC\u0627\u0645 \u0635\u0627\u062F\u0642\u0627\u0646\u0647
+          \u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u062F \u0634\u0631\u0648\u0639
+          \u06AF\u0641\u062A\u200C\u0648\u06AF\u0648\u06CC\u06CC \u0628\u0627\u0634\u062F
+          \u06A9\u0647 \u0639\u0642\u0628 \u0627\u0646\u062F\u0627\u062E\u062A\u0647\u200C\u0627\u06CC."
+      lean: +
+      lens: talk
+    reversed:
+      theme:
+        en: Sensitivity
+        fa: "\u0628\u0631\u062F\u0627\u0634\u062A \u0639\u062C\u0648\u0644\u0627\u0646\u0647
+          \u0627\u0632 \u06CC\u06A9 \u067E\u06CC\u0627\u0645"
+      insight:
+        en: A remark may feel more personal than intended.
+        fa: "\u0627\u0632 \u0631\u0648\u06CC \u0644\u062D\u0646 \u06CC\u06A9 \u067E\u06CC\u0627\u0645
+          \u06A9\u0648\u062A\u0627\u0647 \u0646\u0645\u06CC\u200C\u062A\u0648\u0627\u0646
+          \u0628\u0627 \u0627\u0637\u0645\u06CC\u0646\u0627\u0646 \u06AF\u0641\u062A
+          \u0641\u0631\u0633\u062A\u0646\u062F\u0647 \u0686\u0647 \u0627\u062D\u0633\u0627\u0633\u06CC
+          \u062F\u0627\u0634\u062A\u0647 \u0627\u0633\u062A. \u06CC\u06A9 \u06A9\u0644\u0645\u0647
+          \u0645\u0645\u06A9\u0646 \u0627\u0633\u062A \u0686\u0646\u062F \u0645\u0639\u0646\u06CC
+          \u062F\u0627\u0634\u062A\u0647 \u0628\u0627\u0634\u062F."
+      step:
+        en: Check what the speaker meant before responding.
+        fa: "\u0642\u0628\u0644 \u0627\u0632 \u062C\u0648\u0627\u0628 \u062F\u0627\u062F\u0646\u060C
+          \u0628\u067E\u0631\u0633 \u0645\u0646\u0638\u0648\u0631\u0634 \u0627\u0632
+          \u0647\u0645\u0627\u0646 \u0639\u0628\u0627\u0631\u062A \u0686\u0647 \u0628\u0648\u062F\u0647
+          \u0627\u0633\u062A."
+      question:
+        en: Does the message say that or am I reading it into the words?
+        fa: "\u0622\u06CC\u0627 \u0645\u062A\u0646 \u067E\u06CC\u0627\u0645 \u0647\u0645\u06CC\u0646
+          \u0631\u0627 \u0645\u06CC\u200C\u06AF\u0648\u06CC\u062F \u06CC\u0627 \u0645\u0646
+          \u0627\u06CC\u0646\u200C\u0637\u0648\u0631 \u0628\u0631\u062F\u0627\u0634\u062A
+          \u06A9\u0631\u062F\u0647\u200C\u0627\u0645\u061F"
+      brief:
+        en: A remark may feel more personal than intended.
+        fa: "\u0645\u0645\u06A9\u0646 \u0627\u0633\u062A \u0627\u0632 \u06CC\u06A9
+          \u067E\u06CC\u0627\u0645 \u06A9\u0648\u062A\u0627\u0647 \u0646\u062A\u06CC\u062C\u0647\u200C\u0627\u06CC
+          \u06AF\u0631\u0641\u062A\u0647 \u0628\u0627\u0634\u06CC \u06A9\u0647 \u0645\u0646\u0638\u0648\u0631
+          \u0641\u0631\u0633\u062A\u0646\u062F\u0647 \u0646\u0628\u0648\u062F\u0647
+          \u0627\u0633\u062A."
+      lean: '?'
+      lens: verify
+  face: {fileID: 2800000, guid: 611a4d23b6e3e2b499e94a8f793a8d23, type: 3}

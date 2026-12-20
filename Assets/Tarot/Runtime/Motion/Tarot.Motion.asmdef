@@ -1,0 +1,7 @@
+{
+  "name": "Tarot.Motion",
+  "rootNamespace": "Tarot.Motion",
+  "references": [
+    "Tarot.Data"
+  ]
+}

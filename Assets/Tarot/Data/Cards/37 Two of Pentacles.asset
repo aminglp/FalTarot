@@ -1,0 +1,91 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc689d1915aad8149804674ec7cd6657, type: 3}
+  m_Name: 37 Two of Pentacles
+  m_EditorClassIdentifier: Tarot.Game::Tarot.Game.CardDefinition
+  data:
+    id: 37
+    suit: 2
+    rank: 2
+    name:
+      en: Two of Pentacles
+      fa: "\u062F\u0648 \u0633\u06A9\u0647"
+    symbol:
+      en: Two coins linked by a loop
+      fa: "\u062F\u0648 \u0633\u06A9\u0647 \u062F\u0631 \u062D\u0644\u0642\u0647\u0654
+        \u0628\u06CC\u200C\u0646\u0647\u0627\u06CC\u062A"
+    upright:
+      theme:
+        en: Balancing tasks
+        fa: "\u062A\u0642\u0633\u06CC\u0645 \u0648\u0642\u062A \u0628\u06CC\u0646
+          \u062F\u0648 \u0645\u0633\u0626\u0648\u0644\u06CC\u062A"
+      insight:
+        en: Two demands may need different time slots.
+        fa: "\u0628\u0631\u0627\u06CC \u0631\u0633\u06CC\u062F\u06AF\u06CC \u0628\u0647
+          \u062F\u0648 \u06A9\u0627\u0631 \u0647\u0645\u200C\u0632\u0645\u0627\u0646
+          \u0634\u0627\u06CC\u062F \u0644\u0627\u0632\u0645 \u0628\u0627\u0634\u062F
+          \u0648\u0642\u062A \u0647\u0631 \u06A9\u062F\u0627\u0645 \u0631\u0627 \u062C\u062F\u0627
+          \u06A9\u0646\u06CC. \u0639\u0648\u0636 \u06A9\u0631\u062F\u0646 \u0645\u062F\u0627\u0648\u0645
+          \u06A9\u0627\u0631 \u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u062F \u062A\u0645\u0631\u06A9\u0632\u062A
+          \u0631\u0627 \u06A9\u0645 \u06A9\u0646\u062F."
+      step:
+        en: Block time for each task separately.
+        fa: "\u062F\u0631 \u0628\u0631\u0646\u0627\u0645\u0647\u0654 \u0641\u0631\u062F\u0627
+          \u0628\u0631\u0627\u06CC \u0647\u0631 \u06A9\u0627\u0631 \u06CC\u06A9 \u0628\u0627\u0632\u0647\u0654
+          \u062C\u062F\u0627 \u0628\u06AF\u0630\u0627\u0631 \u0648 \u06A9\u0645\u06CC
+          \u0648\u0642\u062A \u0628\u0631\u0627\u06CC \u062A\u0623\u062E\u06CC\u0631
+          \u0627\u062D\u062A\u0645\u0627\u0644\u06CC \u0646\u06AF\u0647 \u062F\u0627\u0631."
+      question:
+        en: How could I divide my time between these responsibilities?
+        fa: "\u0686\u0637\u0648\u0631 \u0648\u0642\u062A\u0645 \u0631\u0627 \u0628\u06CC\u0646
+          \u0627\u06CC\u0646 \u062F\u0648 \u0645\u0633\u0626\u0648\u0644\u06CC\u062A
+          \u062A\u0642\u0633\u06CC\u0645 \u06A9\u0646\u0645\u061F"
+      brief:
+        en: Two demands may need different time slots.
+        fa: "\u0647\u0631 \u062F\u0648 \u0645\u0633\u0626\u0648\u0644\u06CC\u062A
+          \u0634\u062F\u0646\u06CC\u200C\u0627\u0646\u062F\u060C \u0628\u0647 \u0634\u0631\u0637\u06CC
+          \u06A9\u0647 \u0628\u0631\u0627\u06CC \u0647\u0631 \u06A9\u062F\u0627\u0645
+          \u0648\u0642\u062A \u0645\u0634\u062E\u0635 \u0628\u06AF\u0630\u0627\u0631\u06CC."
+      lean: '?'
+      lens: pace
+    reversed:
+      theme:
+        en: Overload
+        fa: "\u0642\u0628\u0648\u0644 \u06A9\u0631\u062F\u0646 \u06A9\u0627\u0631
+          \u0628\u06CC\u0634 \u0627\u0632 \u062A\u0648\u0627\u0646"
+      insight:
+        en: Your commitments may exceed your available time.
+        fa: "\u0648\u0642\u062A\u06CC \u0686\u0646\u062F \u062A\u0639\u0647\u062F
+          \u0645\u0647\u0644\u062A \u0646\u0632\u062F\u06CC\u06A9 \u062F\u0627\u0631\u0646\u062F\u060C
+          \u0645\u0645\u06A9\u0646 \u0627\u0633\u062A \u062D\u062A\u06CC \u0628\u0627
+          \u062A\u0644\u0627\u0634 \u0632\u06CC\u0627\u062F \u0647\u0645 \u0646\u062A\u0648\u0627\u0646\u06CC
+          \u0647\u0645\u0647 \u0631\u0627 \u0628\u0647 \u0645\u0648\u0642\u0639 \u0627\u0646\u062C\u0627\u0645
+          \u0628\u062F\u0647\u06CC."
+      step:
+        en: Postpone one low-priority task.
+        fa: "\u06CC\u06A9\u06CC \u0627\u0632 \u062A\u0639\u0647\u062F\u0647\u0627
+          \u0631\u0627 \u0628\u0631\u0627\u06CC \u0648\u0627\u06AF\u0630\u0627\u0631\u06CC
+          \u06CC\u0627 \u062A\u063A\u06CC\u06CC\u0631 \u0645\u0648\u0639\u062F \u0627\u0646\u062A\u062E\u0627\u0628
+          \u06A9\u0646 \u0648 \u0627\u0645\u0631\u0648\u0632 \u0628\u0627 \u0641\u0631\u062F
+          \u0645\u0631\u0628\u0648\u0637 \u0635\u062D\u0628\u062A \u06A9\u0646."
+      question:
+        en: Which existing commitment would lose time if I said yes?
+        fa: "\u067E\u0630\u06CC\u0631\u0641\u062A\u0646 \u0627\u06CC\u0646 \u06A9\u0627\u0631\u060C
+          \u0648\u0642\u062A \u06A9\u062F\u0627\u0645 \u062A\u0639\u0647\u062F \u0642\u0628\u0644\u06CC\u200C\u0627\u0645
+          \u0631\u0627 \u0645\u06CC\u200C\u06AF\u06CC\u0631\u062F\u061F"
+      brief:
+        en: Your commitments may exceed your available time.
+        fa: "\u06A9\u0627\u0631 \u0628\u06CC\u0634\u062A\u0631\u06CC \u0627\u0632
+          \u0648\u0642\u062A\u06CC \u06A9\u0647 \u062F\u0627\u0631\u06CC \u067E\u0630\u06CC\u0631\u0641\u062A\u0647\u200C\u0627\u06CC."
+      lean: '-'
+      lens: boundary
+  face: {fileID: 2800000, guid: 3512ff1b8350fdd46b19f2a785d48b86, type: 3}

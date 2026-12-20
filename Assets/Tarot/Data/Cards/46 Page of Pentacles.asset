@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc689d1915aad8149804674ec7cd6657, type: 3}
+  m_Name: 46 Page of Pentacles
+  m_EditorClassIdentifier: Tarot.Game::Tarot.Game.CardDefinition
+  data:
+    id: 46
+    suit: 2
+    rank: 11
+    name:
+      en: Page of Pentacles
+      fa: "\u067E\u06CC\u0627\u0645\u200C\u0622\u0648\u0631 \u0633\u06A9\u0647"
+    symbol:
+      en: A young figure studying a coin
+      fa: "\u062C\u0648\u0627\u0646\u0650 \u0645\u062D\u0648\u0650 \u0633\u06A9\u0647"
+    upright:
+      theme:
+        en: Practical learning
+        fa: "\u06CC\u0627\u062F \u06AF\u0631\u0641\u062A\u0646 \u0628\u0627 \u0627\u0646\u062C\u0627\u0645
+          \u062F\u0627\u062F\u0646"
+      insight:
+        en: A new skill develops faster through a real task.
+        fa: "\u0634\u0627\u06CC\u062F \u0628\u0631\u0627\u06CC \u0641\u0647\u0645\u06CC\u062F\u0646
+          \u0686\u06CC\u0632\u06CC \u06A9\u0647 \u0645\u06CC\u200C\u062E\u0648\u0627\u0647\u06CC
+          \u06CC\u0627\u062F \u0628\u06AF\u06CC\u0631\u06CC \u0644\u0627\u0632\u0645
+          \u0628\u0627\u0634\u062F \u0622\u0646 \u0631\u0627 \u062F\u0631 \u06CC\u06A9
+          \u06A9\u0627\u0631 \u0648\u0627\u0642\u0639\u06CC \u0628\u0647 \u06A9\u0627\u0631
+          \u0628\u0628\u0631\u06CC."
+      step:
+        en: Complete one beginner exercise today.
+        fa: "\u06CC\u06A9 \u062A\u0645\u0631\u06CC\u0646 \u06A9\u0648\u0686\u06A9
+          \u0628\u0627 \u0646\u062A\u06CC\u062C\u0647\u0654 \u0642\u0627\u0628\u0644
+          \u0645\u0634\u0627\u0647\u062F\u0647 \u0627\u0646\u062A\u062E\u0627\u0628
+          \u06A9\u0646 \u0648 \u062A\u0627 \u0622\u062E\u0631 \u0627\u0646\u062C\u0627\u0645\u0634
+          \u0628\u062F\u0647."
+      question:
+        en: What could I learn by doing it myself?
+        fa: "\u0686\u0647 \u0686\u06CC\u0632\u06CC \u0631\u0627 \u0628\u0627 \u0627\u0646\u062C\u0627\u0645
+          \u062F\u0627\u062F\u0646 \u0628\u0647\u062A\u0631 \u06CC\u0627\u062F \u0645\u06CC\u200C\u06AF\u06CC\u0631\u0645\u061F"
+      brief:
+        en: A new skill develops faster through a real task.
+        fa: "\u0628\u0627 \u0627\u0646\u062C\u0627\u0645 \u06CC\u06A9 \u06A9\u0627\u0631
+          \u0648\u0627\u0642\u0639\u06CC \u0633\u0631\u06CC\u0639\u200C\u062A\u0631
+          \u0645\u06CC\u200C\u0641\u0647\u0645\u06CC \u0686\u0647 \u0686\u06CC\u0632\u06CC
+          \u0631\u0627 \u0628\u0627\u06CC\u062F \u06CC\u0627\u062F \u0628\u06AF\u06CC\u0631\u06CC."
+      lean: +
+      lens: practice
+    reversed:
+      theme:
+        en: Planning without practice
+        fa: "\u0628\u0631\u0646\u0627\u0645\u0647\u200C\u0631\u06CC\u0632\u06CC \u0628\u0647
+          \u062C\u0627\u06CC \u0634\u0631\u0648\u0639"
+      insight:
+        en: Research may be replacing the first attempt.
+        fa: "\u0645\u0645\u06A9\u0646 \u0627\u0633\u062A \u0628\u0631\u0627\u06CC
+          \u062C\u0645\u0639 \u06A9\u0631\u062F\u0646 \u0627\u0637\u0644\u0627\u0639\u0627\u062A
+          \u0648\u0642\u062A \u0632\u06CC\u0627\u062F\u06CC \u06AF\u0630\u0627\u0634\u062A\u0647
+          \u0628\u0627\u0634\u06CC \u0648 \u0647\u0646\u0648\u0632 \u0646\u062F\u0627\u0646\u06CC
+          \u06A9\u062F\u0627\u0645 \u0628\u062E\u0634 \u06A9\u0627\u0631 \u062F\u0631
+          \u0639\u0645\u0644 \u0633\u062E\u062A \u0627\u0633\u062A."
+      step:
+        en: Try one exercise before revising the plan.
+        fa: "\u0628\u0631\u0627\u06CC \u0627\u0645\u0631\u0648\u0632 \u06CC\u06A9
+          \u06A9\u0627\u0631 \u062F\u0647\u200C\u062F\u0642\u06CC\u0642\u0647\u200C\u0627\u06CC
+          \u0627\u0646\u062A\u062E\u0627\u0628 \u06A9\u0646 \u06A9\u0647 \u0646\u062A\u06CC\u062C\u0647\u200C\u0627\u0634
+          \u0631\u0627 \u0628\u062A\u0648\u0627\u0646\u06CC \u0628\u0647 \u06A9\u0633\u06CC
+          \u0646\u0634\u0627\u0646 \u0628\u062F\u0647\u06CC."
+      question:
+        en: Where can I start with the plan I already have?
+        fa: "\u0628\u0627 \u0647\u0645\u06CC\u0646 \u0628\u0631\u0646\u0627\u0645\u0647\u0654
+          \u0641\u0639\u0644\u06CC \u0627\u0632 \u06A9\u062C\u0627 \u0645\u06CC\u200C\u062A\u0648\u0627\u0646\u0645
+          \u0634\u0631\u0648\u0639 \u06A9\u0646\u0645\u061F"
+      brief:
+        en: Research may be replacing the first attempt.
+        fa: "\u0628\u0631\u0646\u0627\u0645\u0647\u200C\u0631\u06CC\u0632\u06CC \u0628\u06CC\u0634
+          \u0627\u0632 \u062D\u062F \u0628\u0627\u0639\u062B \u0634\u062F\u0647 \u0647\u0646\u0648\u0632
+          \u0634\u0631\u0648\u0639 \u0646\u06A9\u0646\u06CC."
+      lean: '?'
+      lens: test
+  face: {fileID: 2800000, guid: 45183e61678879b49bace0b5d888c133, type: 3}

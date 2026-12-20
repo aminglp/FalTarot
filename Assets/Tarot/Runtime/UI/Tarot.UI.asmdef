@@ -1,0 +1,16 @@
+{
+  "name": "Tarot.UI",
+  "rootNamespace": "Tarot.UI",
+  "references": [
+    "Tarot.Application",
+    "Tarot.Core",
+    "Tarot.Audio",
+    "Tarot.Data",
+    "Tarot.Motion",
+    "Tarot.Table",
+    "Tarot.Persistence",
+    "UnityEngine.UI",
+    "Unity.TextMeshPro",
+    "RTLTMPro"
+  ]
+}
